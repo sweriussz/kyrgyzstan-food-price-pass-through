@@ -1,0 +1,1468 @@
+section,row,column,paper,replicated,match
+T1,cpi_food_idx,5,201,201,True
+T1,cpi_food_idx,6,177.60,177.59795024875623,True
+T1,cpi_food_idx,7,53.36,53.36402331434646,True
+T1,cpi_food_idx,8,102.03,102.0255,True
+T1,cpi_food_idx,9,303.10,303.0976,True
+T1,cpi_nonfood_idx,5,201,201,True
+T1,cpi_nonfood_idx,6,190.15,190.15005522388057,True
+T1,cpi_nonfood_idx,7,56.15,56.14865397374798,True
+T1,cpi_nonfood_idx,8,100.87,100.8698,True
+T1,cpi_nonfood_idx,9,321.27,321.2726,True
+T1,cpi_all_idx,5,201,201,True
+T1,cpi_all_idx,6,185.40,185.39752487562188,True
+T1,cpi_all_idx,7,57.32,57.3194720124582,True
+T1,cpi_all_idx,8,101.26,101.2627,True
+T1,cpi_all_idx,9,324.29,324.2911,True
+T1,food_pp,5,201,201,True
+T1,food_pp,6,0.56,0.564545771144279,True
+T1,food_pp,7,1.52,1.5176830399311076,True
+T1,food_pp,8,-3.03,-3.027799999999999,True
+T1,food_pp,9,4.99,4.986000000000004,True
+T1,nonfood_pp,5,201,201,True
+T1,nonfood_pp,6,0.59,0.5851995024875625,True
+T1,nonfood_pp,7,0.76,0.7614992061386218,True
+T1,nonfood_pp,8,-2.67,-2.6731999999999942,True
+T1,nonfood_pp,9,4.76,4.764399999999995,True
+T1,all_pp,5,201,201,True
+T1,all_pp,6,0.59,0.5904532338308456,True
+T1,all_pp,7,0.83,0.8332721604025842,True
+T1,all_pp,8,-1.21,-1.2055000000000007,True
+T1,all_pp,9,3.24,3.242500000000007,True
+T1,usdkgs_avg,5,201,201,True
+T1,usdkgs_avg,6,69.08,69.08226467661693,True
+T1,usdkgs_avg,7,15.74,15.735721276646203,True
+T1,usdkgs_avg,8,44.18,44.1779,True
+T1,usdkgs_avg,9,98.76,98.7603,True
+T1,usdkgs_eop,5,201,201,True
+T1,usdkgs_eop,6,69.09,69.08953731343284,True
+T1,usdkgs_eop,7,15.65,15.649972287964307,True
+T1,usdkgs_eop,8,44.28,44.28,True
+T1,usdkgs_eop,9,89.47,89.4708,True
+T1,rubkgs_avg,5,201,201,True
+T1,rubkgs_avg,6,1.214,1.214016338308458,True
+T1,rubkgs_avg,7,0.215,0.21484419462462787,True
+T1,rubkgs_avg,8,0.842,0.8423,True
+T1,rubkgs_avg,9,1.675,1.674553,True
+T1,remit_net_musd,5,200,200,True
+T1,remit_net_musd,6,163.9,163.9072455,True
+T1,remit_net_musd,7,52.7,52.73398257134344,True
+T1,remit_net_musd,8,48.5,48.4989,True
+T1,remit_net_musd,9,308.0,308.0284,True
+T1,remit_inflow_musd,5,200,200,True
+T1,remit_inflow_musd,6,201.0,200.975714,True
+T1,remit_inflow_musd,7,60.9,60.85349625950865,True
+T1,remit_inflow_musd,8,58.1,58.0899,True
+T1,remit_inflow_musd,9,349.4,349.4081,True
+T1,remit_russia_musd,5,200,200,True
+T1,remit_russia_musd,6,192.3,192.27299600000003,True
+T1,remit_russia_musd,7,57.6,57.64553059259053,True
+T1,remit_russia_musd,8,52.8,52.7686,True
+T1,remit_russia_musd,9,334.9,334.8899,True
+T1,fao_food,5,201,201,True
+T1,fao_food,6,114.0,114.01882537313433,True
+T1,fao_food,7,16.8,16.778665483845938,True
+T1,fao_food,8,84.9,84.9343,True
+T1,fao_food,9,160.2,160.2245,True
+T1,fao_cereals,5,201,201,True
+T1,fao_cereals,6,115.2,115.24648308457712,True
+T1,fao_cereals,7,20.5,20.485861531061186,True
+T1,fao_cereals,8,86.0,85.9558,True
+T1,fao_cereals,9,173.5,173.5207,True
+T1,brent,5,201,201,True
+T1,brent,6,78.3,78.25167164179103,True
+T1,brent,7,23.3,23.345185994241763,True
+T1,brent,8,26.8,26.8486,True
+T1,brent,9,124.7,124.7032,True
+T1,mp_rate,5,201,201,True
+T1,mp_rate,6,7.62,7.623160696517412,True
+T1,mp_rate,7,3.55,3.5458188537765873,True
+T1,mp_rate,8,0.80,0.7987,True
+T1,mp_rate,9,14.00,14.0,True
+T1,kztkgs_avg,5,177,177,True
+T1,kztkgs_avg,6,0.2227,0.22266271186440675,True
+T1,kztkgs_avg,7,0.0549,0.054860692061922595,True
+T1,kztkgs_avg,8,0.1617,0.1617,True
+T1,kztkgs_avg,9,0.3380,0.338,True
+T2,ln_cpi_food_idx,2,201,201,True
+T2,ln_cpi_food_idx,3,-0.05/-0.08 (-2.88),-0.05/-0.08 (-2.88),True
+T2,ln_cpi_food_idx,4,-1.30/-1.41 (-3.43),-1.30/-1.41 (-3.43),True
+T2,ln_cpi_food_idx,5,1.86 (0.463),1.86 (0.463),True
+T2,ln_cpi_food_idx,6,0.37 (0.146),0.37 (0.146),True
+T2,ln_cpi_food_idx,7,-6.76/-6.76 (-2.88),-6.76/-6.76 (-2.88),True
+T2,ln_cpi_food_idx,8,0.13 (0.463),0.13 (0.463),True
+T2,ln_cpi_food_idx,9,I(1),I(1),True
+T2,ln_usdkgs_avg,2,201,201,True
+T2,ln_usdkgs_avg,3,-1.33/-1.33 (-2.88),-1.33/-1.33 (-2.88),True
+T2,ln_usdkgs_avg,4,-1.68/-1.68 (-3.43),-1.68/-1.68 (-3.43),True
+T2,ln_usdkgs_avg,5,1.97 (0.463),1.97 (0.463),True
+T2,ln_usdkgs_avg,6,0.28 (0.146),0.28 (0.146),True
+T2,ln_usdkgs_avg,7,-14.19/-14.19 (-2.88),-14.19/-14.19 (-2.88),True
+T2,ln_usdkgs_avg,8,0.17 (0.463),0.17 (0.463),True
+T2,ln_usdkgs_avg,9,I(1),I(1),True
+T2,ln_rubkgs_avg,2,201,201,True
+T2,ln_rubkgs_avg,3,-2.14/-2.38 (-2.88),-2.14/-2.38 (-2.88),True
+T2,ln_rubkgs_avg,4,-2.89/-3.44 (-3.43),-2.89/-3.44 (-3.43),True
+T2,ln_rubkgs_avg,5,1.33 (0.463),1.33 (0.463),True
+T2,ln_rubkgs_avg,6,0.23 (0.146),0.23 (0.146),True
+T2,ln_rubkgs_avg,7,-8.62/-9.40 (-2.88),-8.62/-9.40 (-2.88),True
+T2,ln_rubkgs_avg,8,0.04 (0.463),0.04 (0.463),True
+T2,ln_rubkgs_avg,9,I(1)/I(0)?,I(1)/I(0)?,True
+T2,ln_remit_net_musd,2,200,200,True
+T2,ln_remit_net_musd,3,-1.58/-4.40 (-2.88),-1.58/-4.40 (-2.88),True
+T2,ln_remit_net_musd,4,-2.71/-6.01 (-3.43),-2.71/-6.01 (-3.43),True
+T2,ln_remit_net_musd,5,1.36 (0.463),1.36 (0.463),True
+T2,ln_remit_net_musd,6,0.10 (0.146),0.10 (0.146),True
+T2,ln_remit_net_musd,7,-6.85/-17.24 (-2.88),-6.85/-17.24 (-2.88),True
+T2,ln_remit_net_musd,8,0.09 (0.463),0.09 (0.463),True
+T2,ln_remit_net_musd,9,I(1)/I(0)?,I(1)/I(0)?,True
+T2,ln_fao_food,2,201,201,True
+T2,ln_fao_food,3,-2.05/-1.63 (-2.88),-2.05/-1.63 (-2.88),True
+T2,ln_fao_food,4,-2.12/-1.71 (-3.43),-2.12/-1.71 (-3.43),True
+T2,ln_fao_food,5,0.47 (0.463),0.47 (0.463),True
+T2,ln_fao_food,6,0.32 (0.146),0.32 (0.146),True
+T2,ln_fao_food,7,-4.46/-8.48 (-2.88),-4.46/-8.48 (-2.88),True
+T2,ln_fao_food,8,0.09 (0.463),0.09 (0.463),True
+T2,ln_fao_food,9,I(1),I(1),True
+T2,ln_cpi_nonfood_idx,2,201,201,True
+T2,ln_cpi_nonfood_idx,3,0.07/0.31 (-2.88),0.07/0.31 (-2.88),True
+T2,ln_cpi_nonfood_idx,4,-1.60/-0.68 (-3.43),-1.60/-0.68 (-3.43),True
+T2,ln_cpi_nonfood_idx,5,2.01 (0.463),2.01 (0.463),True
+T2,ln_cpi_nonfood_idx,6,0.24 (0.146),0.24 (0.146),True
+T2,ln_cpi_nonfood_idx,7,-2.90/-12.13 (-2.88),-2.90/-12.13 (-2.88),True
+T2,ln_cpi_nonfood_idx,8,0.27 (0.463),0.27 (0.463),True
+T2,ln_cpi_nonfood_idx,9,I(1),I(1),True
+T2,ln_cpi_all_idx,2,201,201,True
+T2,ln_cpi_all_idx,3,0.59/0.59 (-2.88),0.59/0.59 (-2.88),True
+T2,ln_cpi_all_idx,4,-0.81/-0.81 (-3.43),-0.81/-0.81 (-3.43),True
+T2,ln_cpi_all_idx,5,2.01 (0.463),2.01 (0.463),True
+T2,ln_cpi_all_idx,6,0.35 (0.146),0.35 (0.146),True
+T2,ln_cpi_all_idx,7,-7.56/-7.56 (-2.88),-7.56/-7.56 (-2.88),True
+T2,ln_cpi_all_idx,8,0.20 (0.463),0.20 (0.463),True
+T2,ln_cpi_all_idx,9,I(1),I(1),True
+T2,ln_rel,2,201,201,True
+T2,ln_rel,3,-2.07/-1.53 (-2.88),-2.07/-1.53 (-2.88),True
+T2,ln_rel,4,-1.53/-1.53 (-3.43),-1.53/-1.53 (-3.43),True
+T2,ln_rel,5,0.49 (0.463),0.49 (0.463),True
+T2,ln_rel,6,0.37 (0.146),0.37 (0.146),True
+T2,ln_rel,7,-7.91/-7.91 (-2.88),-7.91/-7.91 (-2.88),True
+T2,ln_rel,8,0.10 (0.463),0.10 (0.463),True
+T2,ln_rel,9,I(1),I(1),True
+T2,ln_usdkgs_eop,2,201,201,True
+T2,ln_usdkgs_eop,3,-1.06/-1.34 (-2.88),-1.06/-1.34 (-2.88),True
+T2,ln_usdkgs_eop,4,-1.48/-1.58 (-3.43),-1.48/-1.58 (-3.43),True
+T2,ln_usdkgs_eop,5,1.97 (0.463),1.97 (0.463),True
+T2,ln_usdkgs_eop,6,0.28 (0.146),0.28 (0.146),True
+T2,ln_usdkgs_eop,7,-6.12/-7.81 (-2.88),-6.12/-7.81 (-2.88),True
+T2,ln_usdkgs_eop,8,0.16 (0.463),0.16 (0.463),True
+T2,ln_usdkgs_eop,9,I(1),I(1),True
+T2,ln_fao_cereals,2,201,201,True
+T2,ln_fao_cereals,3,-2.13/-2.13 (-2.88),-2.13/-2.13 (-2.88),True
+T2,ln_fao_cereals,4,-2.12/-2.12 (-3.43),-2.12/-2.12 (-3.43),True
+T2,ln_fao_cereals,5,0.23 (0.463),0.23 (0.463),True
+T2,ln_fao_cereals,6,0.23 (0.146),0.23 (0.146),True
+T2,ln_fao_cereals,7,-8.51/-9.75 (-2.88),-8.51/-9.75 (-2.88),True
+T2,ln_fao_cereals,8,0.08 (0.463),0.08 (0.463),True
+T2,ln_fao_cereals,9,I(1),I(1),True
+T2,ln_remit_inflow_musd,2,200,200,True
+T2,ln_remit_inflow_musd,3,-2.22/-3.61 (-2.88),-2.22/-3.61 (-2.88),True
+T2,ln_remit_inflow_musd,4,-6.39/-6.39 (-3.43),-6.39/-6.39 (-3.43),True
+T2,ln_remit_inflow_musd,5,1.62 (0.463),1.62 (0.463),True
+T2,ln_remit_inflow_musd,6,0.08 (0.146),0.08 (0.146),True
+T2,ln_remit_inflow_musd,7,-7.71/-9.63 (-2.88),-7.71/-9.63 (-2.88),True
+T2,ln_remit_inflow_musd,8,0.15 (0.463),0.15 (0.463),True
+T2,ln_remit_inflow_musd,9,I(1)/I(0)?,I(1)/I(0)?,True
+T2,ln_remit_russia_musd,2,200,200,True
+T2,ln_remit_russia_musd,3,-3.18/-4.38 (-2.88),-3.18/-4.38 (-2.88),True
+T2,ln_remit_russia_musd,4,-6.25/-6.25 (-3.43),-6.25/-6.25 (-3.43),True
+T2,ln_remit_russia_musd,5,1.54 (0.463),1.54 (0.463),True
+T2,ln_remit_russia_musd,6,0.11 (0.146),0.11 (0.146),True
+T2,ln_remit_russia_musd,7,-7.64/-9.62 (-2.88),-7.64/-9.62 (-2.88),True
+T2,ln_remit_russia_musd,8,0.17 (0.463),0.17 (0.463),True
+T2,ln_remit_russia_musd,9,I(0) + trend,I(0) + trend,True
+T2,ln_brent,2,201,201,True
+T2,ln_brent,3,-1.78/-2.51 (-2.88),-1.78/-2.51 (-2.88),True
+T2,ln_brent,4,-1.68/-2.49 (-3.43),-1.68/-2.49 (-3.43),True
+T2,ln_brent,5,0.36 (0.463),0.36 (0.463),True
+T2,ln_brent,6,0.27 (0.146),0.27 (0.146),True
+T2,ln_brent,7,-9.13/-9.13 (-2.88),-9.13/-9.13 (-2.88),True
+T2,ln_brent,8,0.08 (0.463),0.08 (0.463),True
+T2,ln_brent,9,I(1),I(1),True
+T2,mp_rate,2,201,201,True
+T2,mp_rate,3,-2.72/-2.31 (-2.88),-2.72/-2.31 (-2.88),True
+T2,mp_rate,4,-2.98/-2.50 (-3.43),-2.98/-2.50 (-3.43),True
+T2,mp_rate,5,0.62 (0.463),0.62 (0.463),True
+T2,mp_rate,6,0.14 (0.146),0.14 (0.146),True
+T2,mp_rate,7,-8.09/-8.09 (-2.88),-8.09/-8.09 (-2.88),True
+T2,mp_rate,8,0.05 (0.463),0.05 (0.463),True
+T2,mp_rate,9,I(1),I(1),True
+T2,ln_kztkgs_avg,2,177,177,True
+T2,ln_kztkgs_avg,3,-1.82/-1.59 (-2.88),-1.82/-1.59 (-2.88),True
+T2,ln_kztkgs_avg,4,-1.61/-1.21 (-3.44),-1.61/-1.21 (-3.44),True
+T2,ln_kztkgs_avg,5,1.45 (0.463),1.45 (0.463),True
+T2,ln_kztkgs_avg,6,0.32 (0.146),0.32 (0.146),True
+T2,ln_kztkgs_avg,7,-4.46/-9.36 (-2.88),-4.46/-9.36 (-2.88),True
+T2,ln_kztkgs_avg,8,0.14 (0.463),0.14 (0.463),True
+T2,ln_kztkgs_avg,9,I(1),I(1),True
+T3,food,2,198,198,True
+T3,food,3,2/1/0,2/1/0,True
+T3,food,4,1.62,1.6155050255004535,True
+T3,food,5.1,2.62,2.62,True
+T3,food,5.2,3.79,3.79,True
+T3,food,6,-0.0307,-0.0307291841945824,True
+T3,food,7,-2.91,-2.91368072100582,True
+T3,food,8,no cointegration,no cointegration,True
+T3,food,9.1,0.0393,0.0393167563399831,True
+T3,food,9.2,0.894,0.8937121450969678,True
+T3,food,10.1,-0.7636,-0.7635827811827539,True
+T3,food,10.2,0.202,0.2020453573148601,True
+T3,food,11,0.054,0.0537051900524795,True
+T3,nonfood,2,198,198,True
+T3,nonfood,3,2/1/0,2/1/0,True
+T3,nonfood,4,5.83,5.831670146279905,True
+T3,nonfood,5.1,2.62,2.62,True
+T3,nonfood,5.2,3.79,3.79,True
+T3,nonfood,6,-0.0002,-0.0001657084377352,True
+T3,nonfood,7,-0.02,-0.0243507849674631,True
+T3,nonfood,8,degenerate (ρ≈0),degenerate (ρ≈0),True
+T3,nonfood,9.1,47.2198,47.219807373455154,True
+T3,nonfood,9.2,0.984,0.9843816121303108,True
+T3,nonfood,10.1,52.2826,52.28258494512507,True
+T3,nonfood,10.2,0.985,0.9846327230175632,True
+T3,nonfood,11,0.921,0.9214073796780416,True
+T3,all,2,198,198,True
+T3,all,3,2/1/2,2/1/2,True
+T3,all,4,3.49,3.489063415806533,True
+T3,all,5.1,2.62,2.62,True
+T3,all,5.2,3.79,3.79,True
+T3,all,6,-0.0036,-0.0035992900834415,True
+T3,all,7,-0.52,-0.5247121215119133,True
+T3,all,8,inconclusive,inconclusive,True
+T3,all,9.1,-0.1970,-0.1969589092046879,True
+T3,all,9.2,0.891,0.8913289020153838,True
+T3,all,10.1,-3.6679,-3.6679123708017936,True
+T3,all,10.2,0.484,0.4837987089861122,True
+T3,all,11,0.101,0.1009174961068302,True
+T3,rel,2,198,198,True
+T3,rel,3,2/1/1,2/1/1,True
+T3,rel,4,1.53,1.5285268999353454,True
+T3,rel,5.1,2.62,2.62,True
+T3,rel,5.2,3.79,3.79,True
+T3,rel,6,-0.0591,-0.0590959467498301,True
+T3,rel,7,-2.90,-2.8972031295473677,True
+T3,rel,8,no cointegration,no cointegration,True
+T3,rel,9.1,-0.1385,-0.1384825741355001,True
+T3,rel,9.2,0.512,0.5123185300181574,True
+T3,rel,10.1,-0.1505,-0.1504716307397348,True
+T3,rel,10.2,0.717,0.7166312768457503,True
+T3,rel,11,0.957,0.9568525297250782,True
+T4,food,2,198,198,True
+T4,food,3,2/1/2,2/1/2,True
+T4,food,4.1,0.1805,0.1804706483038475,True
+T4,food,4.2,0.0256,0.0255568262514658,True
+T4,food,5.1,0.2076,0.2076492244793482,True
+T4,food,5.2,0.0055,0.0055170050852288,True
+T4,food,6.1,0.3649,0.3649346846306559,True
+T4,food,6.2,0.4199,0.4198932345030848,True
+T4,food,7.1,0.3682,0.3681768816465391,True
+T4,food,7.2,0.4236,0.4236237009378477,True
+T4,food,8,0.615,0.6148599371278074,True
+T4,food,9,0.643,0.6434855577532888,True
+T4,nonfood,2,198,198,True
+T4,nonfood,3,2/1/1,2/1/1,True
+T4,nonfood,4.1,0.0861,0.086116741788489,True
+T4,nonfood,4.2,0.0103,0.0103126244387932,True
+T4,nonfood,5.1,0.0724,0.0724308065264819,True
+T4,nonfood,5.2,0.0477,0.0476695990498665,True
+T4,nonfood,6.1,0.1083,0.1082528447279709,True
+T4,nonfood,6.2,0.0910,0.0910489724714713,True
+T4,nonfood,7.1,0.1083,0.1082544636422749,True
+T4,nonfood,7.2,0.0911,0.0910503341029764,True
+T4,nonfood,8,0.349,0.3488825856305796,True
+T4,nonfood,9,0.088,0.0881859643736049,True
+T4,all,2,198,198,True
+T4,all,3,2/1/2,2/1/2,True
+T4,all,4.1,0.1329,0.1329045933572649,True
+T4,all,4.2,0.0015,0.001462253594785,True
+T4,all,5.1,0.1293,0.1293390211562133,True
+T4,all,5.2,0.0016,0.0015763187149062,True
+T4,all,6.1,0.2527,0.2526922344635586,True
+T4,all,6.2,0.2459,0.2459129924233462,True
+T4,all,7.1,0.2541,0.254103232611736,True
+T4,all,7.2,0.2473,0.2472861362307083,True
+T4,all,8,0.592,0.5919417385057233,True
+T4,all,9,0.440,0.4402191333702945,True
+T4,rel,2,198,198,True
+T4,rel,3,2/1/1,2/1/1,True
+T4,rel,4.1,0.0109,0.0109240412212081,True
+T4,rel,4.2,0.9075,0.9075154182683268,True
+T4,rel,5.1,0.1068,0.1068044589042304,True
+T4,rel,5.2,0.2728,0.2728073092017242,True
+T4,rel,6.1,0.0197,0.019695631640074,True
+T4,rel,6.2,0.1926,0.1925643850566226,True
+T4,rel,7.1,0.0198,0.0197659287392397,True
+T4,rel,7.2,0.1933,0.1932516804894112,True
+T4,rel,8,0.464,0.4641429024220751,True
+T4,rel,9,0.362,0.3621619282043211,True
+T5,food,2.1,0.3682,0.3681768816465391,True
+T5,food,2.2,0.4236,0.4236237009378477,True
+T5,food,3,0.830,0.8297084356780716,True
+T5,food,4.1,-0.0554,-0.0554468192913085,True
+T5,food,4.2,-0.509,-0.5089802058616358,True
+T5,food,4.3,0.373,0.3732007398346753,True
+T5,nonfood,2.1,0.1083,0.1082544636422749,True
+T5,nonfood,2.2,0.0911,0.0910503341029764,True
+T5,nonfood,3,0.824,0.8238157861584644,True
+T5,nonfood,4.1,0.0172,0.0172041295392984,True
+T5,nonfood,4.2,-0.111,-0.111100740609631,True
+T5,nonfood,4.3,0.155,0.1545076541094483,True
+T5,all,2.1,0.2541,0.254103232611736,True
+T5,all,2.2,0.2473,0.2472861362307083,True
+T5,all,3,0.959,0.9589888984555952,True
+T5,all,4.1,0.0068,0.0068170963810277,True
+T5,all,4.2,-0.208,-0.207689584582966,True
+T5,all,4.3,0.233,0.2332947566355049,True
+T5,rel,2.1,0.0198,0.0197659287392397,True
+T5,rel,2.2,0.1933,0.1932516804894112,True
+T5,rel,3,0.545,0.5446086150143813,True
+T5,rel,4.1,-0.1735,-0.1734857517501715,True
+T5,rel,4.2,-0.667,-0.6665465960623819,True
+T5,rel,4.3,0.285,0.2846444590878795,True
+T6,H1,Outcome,Supported in the short run,Supported in the short run,True
+T6,H2,Outcome,Larger food point estimates. Neither relative-price impact slope is significant.,Larger food point estimates. Neither relative-price impact slope is significant.,True
+T6,H3,Outcome,Unsupported. Failure to reject equality does not establish symmetry.,Unsupported. Failure to reject equality does not establish symmetry.,True
+A1,food,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food,3,198,198,True
+A1,food,4,1.62,1.6155050255004535,True
+A1,food,5,3.79,3.79,True
+A1,food,6,-0.0307,-0.0307291841945824,True
+A1,food,7,no cointegration,no cointegration,True
+A1,food,8,0.054,0.0537051900524795,True
+A1,food,9.1,0.180,0.1804706483038475,True
+A1,food,9.2,0.208,0.2076492244793482,True
+A1,food,10.1,0.368,0.3681768816465391,True
+A1,food,10.2,0.424,0.4236237009378477,True
+A1,food,11,0.830,0.8297084356780716,True
+A1,food,12.1,-0.055,-0.0554468192913085,True
+A1,food,12.2,-0.509,-0.5089802058616358,True
+A1,food,12.3,0.373,0.3732007398346753,True
+A1,food,13,0.019,0.019347779237919,True
+A1,food,14,no,no,True
+A1,nonfood,2,2010-03…2026-08,2010-03…2026-08,True
+A1,nonfood,3,198,198,True
+A1,nonfood,4,5.83,5.831670146279905,True
+A1,nonfood,5,3.79,3.79,True
+A1,nonfood,6,-0.0002,-0.0001657084377352,True
+A1,nonfood,7,degenerate (ρ≈0),degenerate (ρ≈0),True
+A1,nonfood,8,0.921,0.9214073796780416,True
+A1,nonfood,9.1,0.086,0.086116741788489,True
+A1,nonfood,9.2,0.072,0.0724308065264819,True
+A1,nonfood,10.1,0.108,0.1082544636422749,True
+A1,nonfood,10.2,0.091,0.0910503341029764,True
+A1,nonfood,11,0.824,0.8238157861584644,True
+A1,nonfood,12.1,0.017,0.0172041295392984,True
+A1,nonfood,12.2,-0.111,-0.111100740609631,True
+A1,nonfood,12.3,0.155,0.1545076541094483,True
+A1,nonfood,13,0.0564,0.0564065029781484,True
+A1,nonfood,14,no,no,True
+A1,all,2,2010-03…2026-08,2010-03…2026-08,True
+A1,all,3,198,198,True
+A1,all,4,3.49,3.489063415806533,True
+A1,all,5,3.79,3.79,True
+A1,all,6,-0.0036,-0.0035992900834415,True
+A1,all,7,inconclusive,inconclusive,True
+A1,all,8,0.101,0.1009174961068302,True
+A1,all,9.1,0.133,0.1329045933572649,True
+A1,all,9.2,0.129,0.1293390211562133,True
+A1,all,10.1,0.254,0.254103232611736,True
+A1,all,10.2,0.247,0.2472861362307083,True
+A1,all,11,0.959,0.9589888984555952,True
+A1,all,12.1,0.007,0.0068170963810277,True
+A1,all,12.2,-0.208,-0.207689584582966,True
+A1,all,12.3,0.233,0.2332947566355049,True
+A1,all,13,0.010,0.0098184418887866,True
+A1,all,14,yes,yes,True
+A1,rel,2,2010-03…2026-08,2010-03…2026-08,True
+A1,rel,3,198,198,True
+A1,rel,4,1.53,1.5285268999353454,True
+A1,rel,5,3.79,3.79,True
+A1,rel,6,-0.0591,-0.0590959467498301,True
+A1,rel,7,no cointegration,no cointegration,True
+A1,rel,8,0.957,0.9568525297250782,True
+A1,rel,9.1,0.011,0.0109240412212081,True
+A1,rel,9.2,0.107,0.1068044589042304,True
+A1,rel,10.1,0.020,0.0197659287392397,True
+A1,rel,10.2,0.193,0.1932516804894112,True
+A1,rel,11,0.545,0.5446086150143813,True
+A1,rel,12.1,-0.173,-0.1734857517501715,True
+A1,rel,12.2,-0.667,-0.6665465960623819,True
+A1,rel,12.3,0.285,0.2846444590878795,True
+A1,rel,13,0.370,0.3699759026335553,True
+A1,rel,14,no,no,True
+A1,food_symmetric,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_symmetric,3,198,198,True
+A1,food_symmetric,4,1.29,1.2850599918754382,True
+A1,food_symmetric,5,4.01,4.01,True
+A1,food_symmetric,6,-0.0165,-0.016538964769898,True
+A1,food_symmetric,7,no cointegration,no cointegration,True
+A1,food_symmetric,8,—,,True
+A1,food_symmetric,9.1,0.152,0.1520938887425793,True
+A1,food_symmetric,9.2,0.152,0.1520938887425793,True
+A1,food_symmetric,10.1,0.356,0.3564526407542854,True
+A1,food_symmetric,10.2,0.356,0.3564526407542854,True
+A1,food_symmetric,11,—,,True
+A1,food_symmetric,12.1,0.000,0.0,True
+A1,food_symmetric,13,—,,True
+A1,food_symmetric,14,—,—,True
+A1,food_no_events,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_no_events,3,198,198,True
+A1,food_no_events,4,2.88,2.87582340643546,True
+A1,food_no_events,5,3.79,3.79,True
+A1,food_no_events,6,-0.0334,-0.0333742339702043,True
+A1,food_no_events,7,inconclusive,inconclusive,True
+A1,food_no_events,8,0.086,0.0855341155001019,True
+A1,food_no_events,9.1,0.223,0.2228163408939056,True
+A1,food_no_events,9.2,0.147,0.1467413832901541,True
+A1,food_no_events,10.1,0.458,0.4583478297673131,True
+A1,food_no_events,10.2,0.302,0.3018566515286278,True
+A1,food_no_events,11,0.319,0.3186805794413198,True
+A1,food_no_events,12.1,0.156,0.1564911782386853,True
+A1,food_no_events,12.2,-0.105,-0.1045283953963325,True
+A1,food_no_events,12.3,0.430,0.4295788520512982,True
+A1,food_no_events,13,0.051,0.0511868647209816,True
+A1,food_no_events,14,no,no,True
+A1,food_sa,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_sa,3,198,198,True
+A1,food_sa,4,1.84,1.837785435317995,True
+A1,food_sa,5,3.79,3.79,True
+A1,food_sa,6,-0.0312,-0.0312080152888245,True
+A1,food_sa,7,no cointegration,no cointegration,True
+A1,food_sa,8,0.04994,0.0499391890481802,True
+A1,food_sa,9.1,0.112,0.112154683126743,True
+A1,food_sa,9.2,0.161,0.1607358471715204,True
+A1,food_sa,10.1,0.259,0.2585300904618295,True
+A1,food_sa,10.2,0.371,0.3705155411366257,True
+A1,food_sa,11,0.687,0.6867213848115943,True
+A1,food_sa,12.1,-0.112,-0.1119854506747962,True
+A1,food_sa,12.2,-0.597,-0.5971098955979826,True
+A1,food_sa,12.3,0.352,0.351991618158042,True
+A1,food_sa,13,0.464,0.4644497579282712,True
+A1,food_sa,14,no,no,True
+A1,food_usd_eop,2,2010-04…2026-08,2010-04…2026-08,True
+A1,food_usd_eop,3,197,197,True
+A1,food_usd_eop,4,1.20,1.2043494117382545,True
+A1,food_usd_eop,5,3.79,3.79,True
+A1,food_usd_eop,6,-0.0142,-0.0141687468783699,True
+A1,food_usd_eop,7,no cointegration,no cointegration,True
+A1,food_usd_eop,8,0.043,0.042917763217679,True
+A1,food_usd_eop,9.1,0.147,0.146549758538046,True
+A1,food_usd_eop,9.2,0.052,0.052121887994023,True
+A1,food_usd_eop,10.1,0.384,0.3840049670454424,True
+A1,food_usd_eop,10.2,0.784,0.7840143975275391,True
+A1,food_usd_eop,11,0.136,0.135569479471035,True
+A1,food_usd_eop,12.1,-0.400,-0.4000094304820966,True
+A1,food_usd_eop,12.2,-0.820,-0.819638209172733,True
+A1,food_usd_eop,12.3,0.044,0.044303328521647,True
+A1,food_usd_eop,13,0.051,0.0512293703960075,True
+A1,food_usd_eop,14,no,no,True
+A1,food_thr_0.2pct,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_thr_0.2pct,3,198,198,True
+A1,food_thr_0.2pct,4,1.57,1.570227987736121,True
+A1,food_thr_0.2pct,5,3.79,3.79,True
+A1,food_thr_0.2pct,6,-0.0304,-0.0304271968445314,True
+A1,food_thr_0.2pct,7,no cointegration,no cointegration,True
+A1,food_thr_0.2pct,8,0.064,0.0644802666164889,True
+A1,food_thr_0.2pct,9.1,0.178,0.1781180337175906,True
+A1,food_thr_0.2pct,9.2,0.207,0.2069052636416083,True
+A1,food_thr_0.2pct,10.1,0.363,0.3632855988974957,True
+A1,food_thr_0.2pct,10.2,0.422,0.4219993958403025,True
+A1,food_thr_0.2pct,11,0.817,0.8172961454981005,True
+A1,food_thr_0.2pct,12.1,-0.059,-0.0587137969428068,True
+A1,food_thr_0.2pct,12.2,-0.504,-0.5040353514386944,True
+A1,food_thr_0.2pct,12.3,0.365,0.3645821065951463,True
+A1,food_thr_0.2pct,13,0.020,0.0198232514058652,True
+A1,food_thr_0.2pct,14,no,no,True
+A1,food_fao_cereals,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_fao_cereals,3,198,198,True
+A1,food_fao_cereals,4,0.97,0.9678260212532508,True
+A1,food_fao_cereals,5,3.79,3.79,True
+A1,food_fao_cereals,6,-0.0106,-0.0105583800495852,True
+A1,food_fao_cereals,7,no cointegration,no cointegration,True
+A1,food_fao_cereals,8,0.055,0.055206686393767,True
+A1,food_fao_cereals,9.1,0.140,0.140499735681595,True
+A1,food_fao_cereals,9.2,0.203,0.2027283042565373,True
+A1,food_fao_cereals,10.1,0.287,0.2865010338883003,True
+A1,food_fao_cereals,10.2,0.413,0.4133948614646994,True
+A1,food_fao_cereals,11,0.603,0.6027994658959783,True
+A1,food_fao_cereals,12.1,-0.127,-0.126893827576399,True
+A1,food_fao_cereals,12.2,-0.566,-0.5664259452061342,True
+A1,food_fao_cereals,12.3,0.272,0.2720005337878551,True
+A1,food_fao_cereals,13,0.046,0.0455560910173396,True
+A1,food_fao_cereals,14,no,no,True
+A1,food_remit_inflow,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_remit_inflow,3,198,198,True
+A1,food_remit_inflow,4,1.57,1.5706462444117175,True
+A1,food_remit_inflow,5,3.79,3.79,True
+A1,food_remit_inflow,6,-0.0310,-0.0310018479255388,True
+A1,food_remit_inflow,7,no cointegration,no cointegration,True
+A1,food_remit_inflow,8,0.058,0.0583882591892807,True
+A1,food_remit_inflow,9.1,0.173,0.1730432197480498,True
+A1,food_remit_inflow,9.2,0.197,0.197135011266367,True
+A1,food_remit_inflow,10.1,0.352,0.3523427486437719,True
+A1,food_remit_inflow,10.2,0.401,0.4013973608711445,True
+A1,food_remit_inflow,11,0.849,0.8493572784145966,True
+A1,food_remit_inflow,12.1,-0.049,-0.0490546122273726,True
+A1,food_remit_inflow,12.2,-0.507,-0.5071100360738028,True
+A1,food_remit_inflow,12.3,0.381,0.3812089580033905,True
+A1,food_remit_inflow,13,0.035,0.0354265343362878,True
+A1,food_remit_inflow,14,yes,yes,True
+A1,food_remit_russia,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_remit_russia,3,198,198,True
+A1,food_remit_russia,4,1.62,1.6186243417791495,True
+A1,food_remit_russia,5,3.79,3.79,True
+A1,food_remit_russia,6,-0.0318,-0.0317792625852625,True
+A1,food_remit_russia,7,no cointegration,no cointegration,True
+A1,food_remit_russia,8,0.041,0.0409100642368935,True
+A1,food_remit_russia,9.1,0.174,0.1743532920812794,True
+A1,food_remit_russia,9.2,0.198,0.1977714481250565,True
+A1,food_remit_russia,10.1,0.354,0.3544919409572223,True
+A1,food_remit_russia,10.2,0.402,0.4021053097127008,True
+A1,food_remit_russia,11,0.854,0.8540083163505076,True
+A1,food_remit_russia,12.1,-0.048,-0.0476133687554785,True
+A1,food_remit_russia,12.2,-0.506,-0.5061944837375789,True
+A1,food_remit_russia,12.3,0.381,0.3806128597770406,True
+A1,food_remit_russia,13,0.041,0.0412308735396225,True
+A1,food_remit_russia,14,yes,yes,True
+A1,food_no_rub,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_no_rub,3,198,198,True
+A1,food_no_rub,4,2.03,2.031352778783849,True
+A1,food_no_rub,5,4.01,4.01,True
+A1,food_no_rub,6,-0.0219,-0.0219443113873887,True
+A1,food_no_rub,7,no cointegration,no cointegration,True
+A1,food_no_rub,8,0.015,0.0152659114814719,True
+A1,food_no_rub,9.1,0.183,0.1832660350194045,True
+A1,food_no_rub,9.2,0.185,0.1849987618903811,True
+A1,food_no_rub,10.1,0.384,0.384457683710083,True
+A1,food_no_rub,10.2,0.388,0.3880926188973224,True
+A1,food_no_rub,11,0.989,0.989158472112837,True
+A1,food_no_rub,12.1,-0.004,-0.0036349351872393,True
+A1,food_no_rub,12.2,-0.474,-0.4736211840976734,True
+A1,food_no_rub,12.3,0.449,0.4488881758764227,True
+A1,food_no_rub,13,0.018,0.0175398851196471,True
+A1,food_no_rub,14,no,no,True
+A1,food_brent_mprate,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_brent_mprate,3,198,198,True
+A1,food_brent_mprate,4,2.41,2.409545962600649,True
+A1,food_brent_mprate,5,3.50,3.5,True
+A1,food_brent_mprate,6,-0.0212,-0.0212350020710022,True
+A1,food_brent_mprate,7,inconclusive,inconclusive,True
+A1,food_brent_mprate,8,0.025,0.0246563530281815,True
+A1,food_brent_mprate,9.1,0.158,0.1583562303862325,True
+A1,food_brent_mprate,9.2,0.200,0.1998604594268034,True
+A1,food_brent_mprate,10.1,0.316,0.3164163977524263,True
+A1,food_brent_mprate,10.2,0.399,0.3993472594714663,True
+A1,food_brent_mprate,11,0.737,0.7367235238075563,True
+A1,food_brent_mprate,12.1,-0.083,-0.0829308617190399,True
+A1,food_brent_mprate,12.2,-0.519,-0.5186066581076713,True
+A1,food_brent_mprate,12.3,0.314,0.3137426468651561,True
+A1,food_brent_mprate,13,0.05012,0.0501161194454394,True
+A1,food_brent_mprate,14,no,no,True
+A1,food_kzt,2,2012-03…2026-08,2012-03…2026-08,True
+A1,food_kzt,3,174,174,True
+A1,food_kzt,4,2.65,2.645067715868554,True
+A1,food_kzt,5,3.61,3.61,True
+A1,food_kzt,6,-0.0205,-0.0204519910419633,True
+A1,food_kzt,7,inconclusive,inconclusive,True
+A1,food_kzt,8,0.784,0.7837759062495241,True
+A1,food_kzt,9.1,0.134,0.1341497237546166,True
+A1,food_kzt,9.2,0.152,0.1519919059420515,True
+A1,food_kzt,10.1,0.253,0.2531182827222351,True
+A1,food_kzt,10.2,0.287,0.286783521746966,True
+A1,food_kzt,11,0.898,0.8979538748820064,True
+A1,food_kzt,12.1,-0.034,-0.0336652390247308,True
+A1,food_kzt,12.2,-0.475,-0.475432124687945,True
+A1,food_kzt,12.3,0.397,0.3973115858994659,True
+A1,food_kzt,13,0.003,0.0030522577923171,True
+A1,food_kzt,14,no,no,True
+A1,food_pre_war,2,2010-05…2021-12,2010-05…2021-12,True
+A1,food_pre_war,3,140,140,True
+A1,food_pre_war,4,5.55,5.550537271608392,True
+A1,food_pre_war,5,3.79,3.79,True
+A1,food_pre_war,6,-0.1261,-0.1260853624764014,True
+A1,food_pre_war,7,cointegrated,cointegrated,True
+A1,food_pre_war,8,0.292,0.2923815418237873,True
+A1,food_pre_war,9.1,0.221,0.2213922160819547,True
+A1,food_pre_war,9.2,0.304,0.3041905934694645,True
+A1,food_pre_war,10.1,0.455,0.4546660158508938,True
+A1,food_pre_war,10.2,0.625,0.6247063588761526,True
+A1,food_pre_war,11,0.525,0.5247432433578187,True
+A1,food_pre_war,12.1,-0.170,-0.1700403430252587,True
+A1,food_pre_war,12.2,-0.591,-0.591013602584347,True
+A1,food_pre_war,12.3,0.300,0.3001182478920278,True
+A1,food_pre_war,13,<0.001,0.0006250784810033,True
+A1,food_pre_war,14,yes,yes,True
+A1,food_war_mar_only,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_war_mar_only,3,198,198,True
+A1,food_war_mar_only,4,2.08,2.0764126862974144,True
+A1,food_war_mar_only,5,3.79,3.79,True
+A1,food_war_mar_only,6,-0.0212,-0.0211794763674289,True
+A1,food_war_mar_only,7,no cointegration,no cointegration,True
+A1,food_war_mar_only,8,0.016,0.0157367742231202,True
+A1,food_war_mar_only,9.1,0.225,0.2250614791757904,True
+A1,food_war_mar_only,9.2,0.151,0.150877079034069,True
+A1,food_war_mar_only,10.1,0.461,0.4609789207350624,True
+A1,food_war_mar_only,10.2,0.309,0.3090317957186224,True
+A1,food_war_mar_only,11,0.528,0.527591104455274,True
+A1,food_war_mar_only,12.1,0.152,0.15194712501644,True
+A1,food_war_mar_only,12.2,-0.248,-0.2479410641552652,True
+A1,food_war_mar_only,12.3,0.537,0.5367037137048609,True
+A1,food_war_mar_only,13,0.053,0.0533255670341707,True
+A1,food_war_mar_only,14,yes,yes,True
+A1,food_war_months,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_war_months,3,198,198,True
+A1,food_war_months,4,1.44,1.4350772152824758,True
+A1,food_war_months,5,3.79,3.79,True
+A1,food_war_months,6,-0.0272,-0.0272300452702003,True
+A1,food_war_months,7,no cointegration,no cointegration,True
+A1,food_war_months,8,0.060,0.0595795206425897,True
+A1,food_war_months,9.1,0.169,0.1690578809256939,True
+A1,food_war_months,9.2,0.347,0.3471743078331493,True
+A1,food_war_months,10.1,0.375,0.3748125931641823,True
+A1,food_war_months,10.2,0.770,0.769708586706566,True
+A1,food_war_months,11,0.156,0.1562364136096438,True
+A1,food_war_months,12.1,-0.395,-0.3948959935423836,True
+A1,food_war_months,12.2,-0.865,-0.8653620751335532,True
+A1,food_war_months,12.3,0.070,0.0695957156209526,True
+A1,food_war_months,13,0.028,0.0284807386487595,True
+A1,food_war_months,14,yes,yes,True
+A1,food_2016_2025,2,2016-03…2025-12,2016-03…2025-12,True
+A1,food_2016_2025,3,118,118,True
+A1,food_2016_2025,4,1.98,1.9820135452856216,True
+A1,food_2016_2025,5,3.79,3.79,True
+A1,food_2016_2025,6,-0.0637,-0.063672407553522,True
+A1,food_2016_2025,7,no cointegration,no cointegration,True
+A1,food_2016_2025,8,0.038,0.038033109698264,True
+A1,food_2016_2025,9.1,0.233,0.2334944831094321,True
+A1,food_2016_2025,9.2,0.194,0.1937897327912354,True
+A1,food_2016_2025,10.1,0.407,0.4070411457401581,True
+A1,food_2016_2025,10.2,0.338,0.3378255186913971,True
+A1,food_2016_2025,11,0.808,0.8077645617237076,True
+A1,food_2016_2025,12.1,0.069,0.069215627048761,True
+A1,food_2016_2025,12.2,-0.413,-0.4133178905244252,True
+A1,food_2016_2025,12.3,0.582,0.5819661926308216,True
+A1,food_2016_2025,13,0.006,0.0057986707094968,True
+A1,food_2016_2025,14,yes,yes,True
+A1,food_from_2016,2,2016-03…2026-08,2016-03…2026-08,True
+A1,food_from_2016,3,126,126,True
+A1,food_from_2016,4,1.32,1.3154311161258485,True
+A1,food_from_2016,5,3.79,3.79,True
+A1,food_from_2016,6,-0.0303,-0.0302500539229271,True
+A1,food_from_2016,7,no cointegration,no cointegration,True
+A1,food_from_2016,8,0.304,0.3039585393884304,True
+A1,food_from_2016,9.1,0.199,0.1991984317882693,True
+A1,food_from_2016,9.2,0.164,0.1642113576553241,True
+A1,food_from_2016,10.1,0.353,0.353379704792316,True
+A1,food_from_2016,10.2,0.291,0.2913123390121043,True
+A1,food_from_2016,11,0.825,0.8249521785417225,True
+A1,food_from_2016,12.1,0.062,0.0620673657802117,True
+A1,food_from_2016,12.2,-0.417,-0.4168145448392948,True
+A1,food_from_2016,12.3,0.567,0.5669738797890029,True
+A1,food_from_2016,13,0.007,0.0066594705084565,True
+A1,food_from_2016,14,yes,yes,True
+A1,food_pre_peg,2,2010-03…2024-12,2010-03…2024-12,True
+A1,food_pre_peg,3,178,178,True
+A1,food_pre_peg,4,3.21,3.2079578054473177,True
+A1,food_pre_peg,5,3.79,3.79,True
+A1,food_pre_peg,6,-0.0601,-0.0600738871245252,True
+A1,food_pre_peg,7,inconclusive,inconclusive,True
+A1,food_pre_peg,8,0.030,0.0298942518683471,True
+A1,food_pre_peg,9.1,0.205,0.2047763814972105,True
+A1,food_pre_peg,9.2,0.200,0.1998515731190642,True
+A1,food_pre_peg,10.1,0.424,0.4240498467994672,True
+A1,food_pre_peg,10.2,0.414,0.4138515796799842,True
+A1,food_pre_peg,11,0.970,0.9702596833004392,True
+A1,food_pre_peg,12.1,0.010,0.0101982671194829,True
+A1,food_pre_peg,12.2,-0.472,-0.4724453453868075,True
+A1,food_pre_peg,12.3,0.469,0.4693268739496397,True
+A1,food_pre_peg,13,0.008,0.0076812273768234,True
+A1,food_pre_peg,14,no,no,True
+A1,food_rich_dynamics,2,2010-05…2026-08,2010-05…2026-08,True
+A1,food_rich_dynamics,3,196,196,True
+A1,food_rich_dynamics,4,1.87,1.8705546830367663,True
+A1,food_rich_dynamics,5,3.79,3.79,True
+A1,food_rich_dynamics,6,-0.0224,-0.0223632215380433,True
+A1,food_rich_dynamics,7,no cointegration,no cointegration,True
+A1,food_rich_dynamics,8,0.011,0.010586451137287,True
+A1,food_rich_dynamics,9.1,0.203,0.2031781966577273,True
+A1,food_rich_dynamics,9.2,0.163,0.1625637829655183,True
+A1,food_rich_dynamics,10.1,0.331,0.3309849270380055,True
+A1,food_rich_dynamics,10.2,0.386,0.3859647050729285,True
+A1,food_rich_dynamics,11,0.848,0.8476379803582349,True
+A1,food_rich_dynamics,12.1,-0.055,-0.0549797780349229,True
+A1,food_rich_dynamics,12.2,-0.520,-0.5204044409423547,True
+A1,food_rich_dynamics,12.3,0.402,0.4021127596877046,True
+A1,food_rich_dynamics,13,0.018,0.0180234106678975,True
+A1,food_rich_dynamics,14,yes,yes,True
+A1,food_hac8,2,2010-03…2026-08,2010-03…2026-08,True
+A1,food_hac8,3,198,198,True
+A1,food_hac8,4,1.62,1.6155050255004535,True
+A1,food_hac8,5,3.79,3.79,True
+A1,food_hac8,6,-0.0307,-0.0307291841945824,True
+A1,food_hac8,7,no cointegration,no cointegration,True
+A1,food_hac8,8,0.054,0.0539527301549747,True
+A1,food_hac8,9.1,0.180,0.1804706483038475,True
+A1,food_hac8,9.2,0.208,0.2076492244793482,True
+A1,food_hac8,10.1,0.368,0.3681768816465391,True
+A1,food_hac8,10.2,0.424,0.4236237009378477,True
+A1,food_hac8,11,0.853,0.8528036436478371,True
+A1,food_hac8,12.1,-0.055,-0.0554468192913085,True
+A1,food_hac8,12.2,-0.579,-0.5786587661045538,True
+A1,food_hac8,12.3,0.445,0.4446459147267626,True
+A1,food_hac8,13,0.019,0.019347779237919,True
+A1,food_hac8,14,no,no,True
+A2,ln_cpi_food_idx,4,-3.10,-3.1044104750258543,True
+A2,ln_cpi_food_idx,5,-4.80,-4.8,True
+A2,ln_cpi_food_idx,6,2020-08,2020-08,True
+A2,ln_cpi_food_idx,7,no,no,True
+A2,ln_cpi_food_idx,4,-7.03,-7.034556509401452,True
+A2,ln_cpi_food_idx,5,-4.80,-4.8,True
+A2,ln_cpi_food_idx,6,2019-04,2019-04,True
+A2,ln_cpi_food_idx,7,yes,yes,True
+A2,ln_cpi_food_idx,4,-4.13,-4.1324458629331176,True
+A2,ln_cpi_food_idx,5,-5.08,-5.08,True
+A2,ln_cpi_food_idx,6,2020-08,2020-08,True
+A2,ln_cpi_food_idx,7,no,no,True
+A2,ln_cpi_food_idx,4,-7.05,-7.052528125334307,True
+A2,ln_cpi_food_idx,5,-5.08,-5.08,True
+A2,ln_cpi_food_idx,6,2019-04,2019-04,True
+A2,ln_cpi_food_idx,7,yes,yes,True
+A2,ln_usdkgs_avg,4,-3.87,-3.868054330933204,True
+A2,ln_usdkgs_avg,5,-4.80,-4.8,True
+A2,ln_usdkgs_avg,6,2014-08,2014-08,True
+A2,ln_usdkgs_avg,7,no,no,True
+A2,ln_usdkgs_avg,4,-14.57,-14.56972434102272,True
+A2,ln_usdkgs_avg,5,-4.80,-4.8,True
+A2,ln_usdkgs_avg,6,2016-01,2016-01,True
+A2,ln_usdkgs_avg,7,yes,yes,True
+A2,ln_usdkgs_avg,4,-3.82,-3.822784778800633,True
+A2,ln_usdkgs_avg,5,-5.08,-5.08,True
+A2,ln_usdkgs_avg,6,2014-08,2014-08,True
+A2,ln_usdkgs_avg,7,no,no,True
+A2,ln_usdkgs_avg,4,-14.92,-14.918314617700943,True
+A2,ln_usdkgs_avg,5,-5.08,-5.08,True
+A2,ln_usdkgs_avg,6,2015-12,2015-12,True
+A2,ln_usdkgs_avg,7,yes,yes,True
+A2,ln_rubkgs_avg,4,-4.94,-4.9436393027303405,True
+A2,ln_rubkgs_avg,5,-4.80,-4.8,True
+A2,ln_rubkgs_avg,6,2014-09,2014-09,True
+A2,ln_rubkgs_avg,7,yes,yes,True
+A2,ln_rubkgs_avg,4,-8.75,-8.754005644985833,True
+A2,ln_rubkgs_avg,5,-4.80,-4.8,True
+A2,ln_rubkgs_avg,6,2022-11,2022-11,True
+A2,ln_rubkgs_avg,7,yes,yes,True
+A2,ln_rubkgs_avg,4,-4.95,-4.95028123425779,True
+A2,ln_rubkgs_avg,5,-5.08,-5.08,True
+A2,ln_rubkgs_avg,6,2014-09,2014-09,True
+A2,ln_rubkgs_avg,7,no,no,True
+A2,ln_rubkgs_avg,4,-9.00,-8.996299735102564,True
+A2,ln_rubkgs_avg,5,-5.08,-5.08,True
+A2,ln_rubkgs_avg,6,2015-02,2015-02,True
+A2,ln_rubkgs_avg,7,yes,yes,True
+A2,ln_remit_net_musd,4,-3.72,-3.7175701829854,True
+A2,ln_remit_net_musd,5,-4.80,-4.8,True
+A2,ln_remit_net_musd,6,2014-10,2014-10,True
+A2,ln_remit_net_musd,7,no,no,True
+A2,ln_remit_net_musd,4,-7.28,-7.282350464151179,True
+A2,ln_remit_net_musd,5,-4.80,-4.8,True
+A2,ln_remit_net_musd,6,2022-12,2022-12,True
+A2,ln_remit_net_musd,7,yes,yes,True
+A2,ln_remit_net_musd,4,-3.52,-3.5171065282519267,True
+A2,ln_remit_net_musd,5,-5.08,-5.08,True
+A2,ln_remit_net_musd,6,2022-06,2022-06,True
+A2,ln_remit_net_musd,7,no,no,True
+A2,ln_remit_net_musd,4,-7.64,-7.642006630818029,True
+A2,ln_remit_net_musd,5,-5.08,-5.08,True
+A2,ln_remit_net_musd,6,2016-01,2016-01,True
+A2,ln_remit_net_musd,7,yes,yes,True
+A2,ln_fao_food,4,-4.78,-4.778044173162275,True
+A2,ln_fao_food,5,-4.80,-4.8,True
+A2,ln_fao_food,6,2020-07,2020-07,True
+A2,ln_fao_food,7,no,no,True
+A2,ln_fao_food,4,-4.803172,-4.803172143763534,True
+A2,ln_fao_food,5,-4.80,-4.8,True
+A2,ln_fao_food,6,2022-03,2022-03,True
+A2,ln_fao_food,7,yes,yes,True
+A2,ln_fao_food,4,-5.38,-5.3782565631831485,True
+A2,ln_fao_food,5,-5.08,-5.08,True
+A2,ln_fao_food,6,2020-05,2020-05,True
+A2,ln_fao_food,7,yes,yes,True
+A2,ln_fao_food,4,-5.43,-5.433295817501864,True
+A2,ln_fao_food,5,-5.08,-5.08,True
+A2,ln_fao_food,6,2015-08,2015-08,True
+A2,ln_fao_food,7,yes,yes,True
+A2,ln_cpi_nonfood_idx,4,-3.44,-3.440760676524107,True
+A2,ln_cpi_nonfood_idx,5,-4.80,-4.8,True
+A2,ln_cpi_nonfood_idx,6,2017-11,2017-11,True
+A2,ln_cpi_nonfood_idx,7,no,no,True
+A2,ln_cpi_nonfood_idx,4,-5.05,-5.047734174337297,True
+A2,ln_cpi_nonfood_idx,5,-4.80,-4.8,True
+A2,ln_cpi_nonfood_idx,6,2020-11,2020-11,True
+A2,ln_cpi_nonfood_idx,7,yes,yes,True
+A2,ln_cpi_nonfood_idx,4,-3.30,-3.2977646458226704,True
+A2,ln_cpi_nonfood_idx,5,-5.08,-5.08,True
+A2,ln_cpi_nonfood_idx,6,2017-11,2017-11,True
+A2,ln_cpi_nonfood_idx,7,no,no,True
+A2,ln_cpi_nonfood_idx,4,-5.094009,-5.094008922971547,True
+A2,ln_cpi_nonfood_idx,5,-5.08,-5.08,True
+A2,ln_cpi_nonfood_idx,6,2020-11,2020-11,True
+A2,ln_cpi_nonfood_idx,7,yes,yes,True
+A2,ln_cpi_all_idx,4,-2.69,-2.6852039340852607,True
+A2,ln_cpi_all_idx,5,-4.80,-4.8,True
+A2,ln_cpi_all_idx,6,2022-02,2022-02,True
+A2,ln_cpi_all_idx,7,no,no,True
+A2,ln_cpi_all_idx,4,-8.35,-8.345997913695639,True
+A2,ln_cpi_all_idx,5,-4.80,-4.8,True
+A2,ln_cpi_all_idx,6,2020-08,2020-08,True
+A2,ln_cpi_all_idx,7,yes,yes,True
+A2,ln_cpi_all_idx,4,-3.56,-3.5572095437076188,True
+A2,ln_cpi_all_idx,5,-5.08,-5.08,True
+A2,ln_cpi_all_idx,6,2018-02,2018-02,True
+A2,ln_cpi_all_idx,7,no,no,True
+A2,ln_cpi_all_idx,4,-8.37,-8.36749746716553,True
+A2,ln_cpi_all_idx,5,-5.08,-5.08,True
+A2,ln_cpi_all_idx,6,2019-04,2019-04,True
+A2,ln_cpi_all_idx,7,yes,yes,True
+A2,ln_rel,4,-3.63,-3.630735598558856,True
+A2,ln_rel,5,-4.80,-4.8,True
+A2,ln_rel,6,2020-02,2020-02,True
+A2,ln_rel,7,no,no,True
+A2,ln_rel,4,-8.28,-8.278686508946066,True
+A2,ln_rel,5,-4.80,-4.8,True
+A2,ln_rel,6,2019-02,2019-02,True
+A2,ln_rel,7,yes,yes,True
+A2,ln_rel,4,-4.29,-4.293709072256089,True
+A2,ln_rel,5,-5.08,-5.08,True
+A2,ln_rel,6,2020-02,2020-02,True
+A2,ln_rel,7,no,no,True
+A2,ln_rel,4,-8.48,-8.4763630475909,True
+A2,ln_rel,5,-5.08,-5.08,True
+A2,ln_rel,6,2016-04,2016-04,True
+A2,ln_rel,7,yes,yes,True
+A2,ln_usdkgs_eop,4,-3.78,-3.7805245288779057,True
+A2,ln_usdkgs_eop,5,-4.80,-4.8,True
+A2,ln_usdkgs_eop,6,2014-07,2014-07,True
+A2,ln_usdkgs_eop,7,no,no,True
+A2,ln_usdkgs_eop,4,-6.76,-6.764589884797873,True
+A2,ln_usdkgs_eop,5,-4.80,-4.8,True
+A2,ln_usdkgs_eop,6,2016-01,2016-01,True
+A2,ln_usdkgs_eop,7,yes,yes,True
+A2,ln_usdkgs_eop,4,-3.61,-3.6062677548064914,True
+A2,ln_usdkgs_eop,5,-5.08,-5.08,True
+A2,ln_usdkgs_eop,6,2014-07,2014-07,True
+A2,ln_usdkgs_eop,7,no,no,True
+A2,ln_usdkgs_eop,4,-8.05,-8.047798725348471,True
+A2,ln_usdkgs_eop,5,-5.08,-5.08,True
+A2,ln_usdkgs_eop,6,2016-01,2016-01,True
+A2,ln_usdkgs_eop,7,yes,yes,True
+A2,ln_fao_cereals,4,-3.95,-3.946112616857692,True
+A2,ln_fao_cereals,5,-4.80,-4.8,True
+A2,ln_fao_cereals,6,2020-07,2020-07,True
+A2,ln_fao_cereals,7,no,no,True
+A2,ln_fao_cereals,4,-8.84,-8.843775674438762,True
+A2,ln_fao_cereals,5,-4.80,-4.8,True
+A2,ln_fao_cereals,6,2012-11,2012-11,True
+A2,ln_fao_cereals,7,yes,yes,True
+A2,ln_fao_cereals,4,-3.93,-3.930558044007956,True
+A2,ln_fao_cereals,5,-5.08,-5.08,True
+A2,ln_fao_cereals,6,2020-07,2020-07,True
+A2,ln_fao_cereals,7,no,no,True
+A2,ln_fao_cereals,4,-9.11,-9.11135470325231,True
+A2,ln_fao_cereals,5,-5.08,-5.08,True
+A2,ln_fao_cereals,6,2016-01,2016-01,True
+A2,ln_fao_cereals,7,yes,yes,True
+A2,ln_remit_inflow_musd,4,-6.76,-6.757031886511343,True
+A2,ln_remit_inflow_musd,5,-4.80,-4.8,True
+A2,ln_remit_inflow_musd,6,2014-10,2014-10,True
+A2,ln_remit_inflow_musd,7,yes,yes,True
+A2,ln_remit_inflow_musd,4,-8.22,-8.219908166410772,True
+A2,ln_remit_inflow_musd,5,-4.80,-4.8,True
+A2,ln_remit_inflow_musd,6,2020-04,2020-04,True
+A2,ln_remit_inflow_musd,7,yes,yes,True
+A2,ln_remit_inflow_musd,4,-7.46,-7.460556265720831,True
+A2,ln_remit_inflow_musd,5,-5.08,-5.08,True
+A2,ln_remit_inflow_musd,6,2014-10,2014-10,True
+A2,ln_remit_inflow_musd,7,yes,yes,True
+A2,ln_remit_inflow_musd,4,-8.57,-8.571128408655124,True
+A2,ln_remit_inflow_musd,5,-5.08,-5.08,True
+A2,ln_remit_inflow_musd,6,2016-01,2016-01,True
+A2,ln_remit_inflow_musd,7,yes,yes,True
+A2,ln_remit_russia_musd,4,-6.44,-6.437755645791688,True
+A2,ln_remit_russia_musd,5,-4.80,-4.8,True
+A2,ln_remit_russia_musd,6,2014-10,2014-10,True
+A2,ln_remit_russia_musd,7,yes,yes,True
+A2,ln_remit_russia_musd,4,-8.16,-8.162474663797854,True
+A2,ln_remit_russia_musd,5,-4.80,-4.8,True
+A2,ln_remit_russia_musd,6,2020-04,2020-04,True
+A2,ln_remit_russia_musd,7,yes,yes,True
+A2,ln_remit_russia_musd,4,-7.28,-7.27606781452495,True
+A2,ln_remit_russia_musd,5,-5.08,-5.08,True
+A2,ln_remit_russia_musd,6,2014-10,2014-10,True
+A2,ln_remit_russia_musd,7,yes,yes,True
+A2,ln_remit_russia_musd,4,-8.57,-8.567533870490339,True
+A2,ln_remit_russia_musd,5,-5.08,-5.08,True
+A2,ln_remit_russia_musd,6,2016-01,2016-01,True
+A2,ln_remit_russia_musd,7,yes,yes,True
+A2,ln_brent,4,-3.85,-3.8467876093082505,True
+A2,ln_brent,5,-4.80,-4.8,True
+A2,ln_brent,6,2014-08,2014-08,True
+A2,ln_brent,7,no,no,True
+A2,ln_brent,4,-9.52,-9.52091470005906,True
+A2,ln_brent,5,-4.80,-4.8,True
+A2,ln_brent,6,2020-04,2020-04,True
+A2,ln_brent,7,yes,yes,True
+A2,ln_brent,4,-3.77,-3.7748227929700833,True
+A2,ln_brent,5,-5.08,-5.08,True
+A2,ln_brent,6,2014-08,2014-08,True
+A2,ln_brent,7,no,no,True
+A2,ln_brent,4,-9.80,-9.796870048347284,True
+A2,ln_brent,5,-5.08,-5.08,True
+A2,ln_brent,6,2016-01,2016-01,True
+A2,ln_brent,7,yes,yes,True
+A2,mp_rate,4,-4.29,-4.292195042965618,True
+A2,mp_rate,5,-4.80,-4.8,True
+A2,mp_rate,6,2021-11,2021-11,True
+A2,mp_rate,7,no,no,True
+A2,mp_rate,4,-8.19,-8.189523302861872,True
+A2,mp_rate,5,-4.80,-4.8,True
+A2,mp_rate,6,2015-02,2015-02,True
+A2,mp_rate,7,yes,yes,True
+A2,mp_rate,4,-4.34,-4.344169150444227,True
+A2,mp_rate,5,-5.08,-5.08,True
+A2,mp_rate,6,2021-11,2021-11,True
+A2,mp_rate,7,no,no,True
+A2,mp_rate,4,-8.77,-8.771457585234332,True
+A2,mp_rate,5,-5.08,-5.08,True
+A2,mp_rate,6,2012-12,2012-12,True
+A2,mp_rate,7,yes,yes,True
+A2,ln_kztkgs_avg,4,-6.45,-6.4536699332719145,True
+A2,ln_kztkgs_avg,5,-4.80,-4.8,True
+A2,ln_kztkgs_avg,6,2015-07,2015-07,True
+A2,ln_kztkgs_avg,7,yes,yes,True
+A2,ln_kztkgs_avg,4,-5.22,-5.216679672211828,True
+A2,ln_kztkgs_avg,5,-4.80,-4.8,True
+A2,ln_kztkgs_avg,6,2015-07,2015-07,True
+A2,ln_kztkgs_avg,7,yes,yes,True
+A2,ln_kztkgs_avg,4,-6.56,-6.560180631638029,True
+A2,ln_kztkgs_avg,5,-5.08,-5.08,True
+A2,ln_kztkgs_avg,6,2015-07,2015-07,True
+A2,ln_kztkgs_avg,7,yes,yes,True
+A2,ln_kztkgs_avg,4,-5.21,-5.213328011625881,True
+A2,ln_kztkgs_avg,5,-5.08,-5.08,True
+A2,ln_kztkgs_avg,6,2015-07,2015-07,True
+A2,ln_kztkgs_avg,7,yes,yes,True
+A3_UECM,food,2,0.5008,0.5008246143812622,True
+A3_UECM,food,3,<0.001,6.436277800970334e-06,True
+A3_UECM,food,4,0.0130,0.0130313903234509,True
+A3_UECM,food,5,0.0193,0.0193477792378022,True
+A3_UECM,food,6,no,no,True
+A3_UECM,food,7,no,no,True
+A3_UECM,food,8,0.2056,0.2055958579161662,True
+A3_UECM,food,9,0.0092,0.0091696130545232,True
+A3_UECM,nonfood,2,0.9815,0.9814538476577064,True
+A3_UECM,nonfood,3,<0.001,6.293955863329354e-12,True
+A3_UECM,nonfood,4,<0.001,7.268841859013637e-09,True
+A3_UECM,nonfood,5,0.0564,0.0564065029782251,True
+A3_UECM,nonfood,6,no,no,True
+A3_UECM,nonfood,7,no,no,True
+A3_UECM,nonfood,8,0.9736,0.9735502597666073,True
+A3_UECM,nonfood,9,0.1666,0.16663592191016,True
+A3_UECM,all,2,0.5945,0.5945109033418545,True
+A3_UECM,all,3,0.0637,0.063670694506549,True
+A3_UECM,all,4,0.9713,0.9713354534384436,True
+A3_UECM,all,5,0.0098,0.0098184418887791,True
+A3_UECM,all,6,yes,yes,True
+A3_UECM,all,7,no,no,True
+A3_UECM,all,8,0.7102,0.710160361142318,True
+A3_UECM,all,9,0.0108,0.0108030467924118,True
+A3_UECM,rel,2,0.2712,0.271179749165416,True
+A3_UECM,rel,3,0.0029,0.0028804387314809,True
+A3_UECM,rel,4,0.1951,0.1950747249976818,True
+A3_UECM,rel,5,0.3700,0.3699759026338432,True
+A3_UECM,rel,6,no,no,True
+A3_UECM,rel,7,no,no,True
+A3_UECM,rel,8,0.1745,0.1745277638945907,True
+A3_UECM,rel,9,0.0102,0.0101839047397857,True
+A3_UECM,food_symmetric,2,0.4633,0.4633322826578842,True
+A3_UECM,food_symmetric,3,<0.001,4.81644360461767e-08,True
+A3_UECM,food_symmetric,4,0.0403,0.0403044772843581,True
+A3_UECM,food_symmetric,5,0.0250,0.0250063727068147,True
+A3_UECM,food_symmetric,6,no,no,True
+A3_UECM,food_symmetric,7,no,no,True
+A3_UECM,food_symmetric,8,0.4887,0.4887171655196324,True
+A3_UECM,food_symmetric,9,0.0071,0.0070801124794037,True
+A3_UECM,food_no_events,2,0.5925,0.5925142675288861,True
+A3_UECM,food_no_events,3,<0.001,0.0001267287594573,True
+A3_UECM,food_no_events,4,<0.001,0.0003492437990666,True
+A3_UECM,food_no_events,5,0.0512,0.0511868647208255,True
+A3_UECM,food_no_events,6,no,no,True
+A3_UECM,food_no_events,7,no,no,True
+A3_UECM,food_no_events,8,0.3326,0.3326256052497924,True
+A3_UECM,food_no_events,9,0.0566,0.056626108858,True
+A3_UECM,food_sa,2,0.4938,0.4938218885285513,True
+A3_UECM,food_sa,3,<0.001,3.5304988254906534e-06,True
+A3_UECM,food_sa,4,0.1127,0.1127188723341297,True
+A3_UECM,food_sa,5,0.4644,0.4644497579286408,True
+A3_UECM,food_sa,6,no,no,True
+A3_UECM,food_sa,7,no,no,True
+A3_UECM,food_sa,8,0.1612,0.1611637119705127,True
+A3_UECM,food_sa,9,0.0113,0.0112577418795653,True
+A3_UECM,food_usd_eop,2,0.6564,0.6564032965181177,True
+A3_UECM,food_usd_eop,3,0.1837,0.1837237098663152,True
+A3_UECM,food_usd_eop,4,0.8638,0.8638112139454808,True
+A3_UECM,food_usd_eop,5,0.0512,0.051229370395943,True
+A3_UECM,food_usd_eop,6,no,no,True
+A3_UECM,food_usd_eop,7,no,no,True
+A3_UECM,food_usd_eop,8,0.3533,0.3533261805561994,True
+A3_UECM,food_usd_eop,9,0.2703,0.2703465822815408,True
+A3_UECM,food_thr_0.2pct,2,0.5032,0.503244581201221,True
+A3_UECM,food_thr_0.2pct,3,<0.001,6.793690554704594e-06,True
+A3_UECM,food_thr_0.2pct,4,0.0136,0.0135761413243538,True
+A3_UECM,food_thr_0.2pct,5,0.0198,0.0198232514057064,True
+A3_UECM,food_thr_0.2pct,6,no,no,True
+A3_UECM,food_thr_0.2pct,7,no,no,True
+A3_UECM,food_thr_0.2pct,8,0.2023,0.2023054526761686,True
+A3_UECM,food_thr_0.2pct,9,0.0089,0.0088866614314412,True
+A3_UECM,food_fao_cereals,2,0.4274,0.4274029185720561,True
+A3_UECM,food_fao_cereals,3,<0.001,9.729428244595358e-05,True
+A3_UECM,food_fao_cereals,4,0.1854,0.1853868299381103,True
+A3_UECM,food_fao_cereals,5,0.0456,0.0455560910173068,True
+A3_UECM,food_fao_cereals,6,no,no,True
+A3_UECM,food_fao_cereals,7,no,no,True
+A3_UECM,food_fao_cereals,8,0.1444,0.1443819743919561,True
+A3_UECM,food_fao_cereals,9,0.4248,0.4248219846681746,True
+A3_UECM,food_remit_inflow,2,0.5158,0.5158483109534464,True
+A3_UECM,food_remit_inflow,3,<0.001,7.688116831452077e-07,True
+A3_UECM,food_remit_inflow,4,0.0103,0.0102747518896749,True
+A3_UECM,food_remit_inflow,5,0.0354,0.0354265343361413,True
+A3_UECM,food_remit_inflow,6,yes,yes,True
+A3_UECM,food_remit_inflow,7,yes,yes,True
+A3_UECM,food_remit_inflow,8,0.2205,0.2205408986770831,True
+A3_UECM,food_remit_inflow,9,0.0132,0.0132012632318521,True
+A3_UECM,food_remit_russia,2,0.5343,0.5342619442097967,True
+A3_UECM,food_remit_russia,3,<0.001,5.467315003079432e-07,True
+A3_UECM,food_remit_russia,4,0.0097,0.0096835065477092,True
+A3_UECM,food_remit_russia,5,0.0412,0.0412308735394264,True
+A3_UECM,food_remit_russia,6,yes,yes,True
+A3_UECM,food_remit_russia,7,yes,yes,True
+A3_UECM,food_remit_russia,8,0.2393,0.2392941967612366,True
+A3_UECM,food_remit_russia,9,0.0143,0.0143417380223641,True
+A3_UECM,food_no_rub,2,0.5800,0.580015497351285,True
+A3_UECM,food_no_rub,3,<0.001,3.473294216449514e-05,True
+A3_UECM,food_no_rub,4,0.2539,0.2539434486187062,True
+A3_UECM,food_no_rub,5,0.0175,0.0175398851195328,True
+A3_UECM,food_no_rub,6,no,no,True
+A3_UECM,food_no_rub,7,no,no,True
+A3_UECM,food_no_rub,8,0.2025,0.2025260502368952,True
+A3_UECM,food_no_rub,9,0.0643,0.0643118337325765,True
+A3_UECM,food_brent_mprate,2,0.8659,0.865898117731482,True
+A3_UECM,food_brent_mprate,3,<0.001,9.199463900593888e-07,True
+A3_UECM,food_brent_mprate,4,0.0030,0.0029609909009794,True
+A3_UECM,food_brent_mprate,5,0.05012,0.0501161194449344,True
+A3_UECM,food_brent_mprate,6,no,no,True
+A3_UECM,food_brent_mprate,7,yes,yes,True
+A3_UECM,food_brent_mprate,8,0.6533,0.6532900017530887,True
+A3_UECM,food_brent_mprate,9,0.0135,0.013457598097941,True
+A3_UECM,food_kzt,2,0.8750,0.8750043812966468,True
+A3_UECM,food_kzt,3,<0.001,0.0003595267357775,True
+A3_UECM,food_kzt,4,0.1696,0.1696456970549373,True
+A3_UECM,food_kzt,5,0.0031,0.0030522577923505,True
+A3_UECM,food_kzt,6,no,no,True
+A3_UECM,food_kzt,7,no,no,True
+A3_UECM,food_kzt,8,0.5296,0.5295567659666607,True
+A3_UECM,food_kzt,9,0.2082,0.2082018543970024,True
+A3_UECM,food_pre_war,2,0.0686,0.0686046736446494,True
+A3_UECM,food_pre_war,3,0.0242,0.0242356332546859,True
+A3_UECM,food_pre_war,4,0.9256,0.9255725849830316,True
+A3_UECM,food_pre_war,5,<0.001,0.0006250784810068,True
+A3_UECM,food_pre_war,6,yes,yes,True
+A3_UECM,food_pre_war,7,no,no,True
+A3_UECM,food_pre_war,8,0.0559,0.0558532526428355,True
+A3_UECM,food_pre_war,9,0.4978,0.4978406790289983,True
+A3_UECM,food_war_mar_only,2,0.4769,0.4768532007496958,True
+A3_UECM,food_war_mar_only,3,0.0010,0.0010495630296682,True
+A3_UECM,food_war_mar_only,4,0.6936,0.6936200041180243,True
+A3_UECM,food_war_mar_only,5,0.0533,0.0533255670340265,True
+A3_UECM,food_war_mar_only,6,yes,yes,True
+A3_UECM,food_war_mar_only,7,no,no,True
+A3_UECM,food_war_mar_only,8,0.1976,0.1975897774226367,True
+A3_UECM,food_war_mar_only,9,0.0978,0.0978086839741575,True
+A3_UECM,food_war_months,2,0.4984,0.4983741305346237,True
+A3_UECM,food_war_months,3,<0.001,0.0004466476330737,True
+A3_UECM,food_war_months,4,0.2286,0.2286054826888584,True
+A3_UECM,food_war_months,5,0.0285,0.0284807386485044,True
+A3_UECM,food_war_months,6,yes,yes,True
+A3_UECM,food_war_months,7,no,no,True
+A3_UECM,food_war_months,8,0.2090,0.2090298963289564,True
+A3_UECM,food_war_months,9,0.0161,0.0161224190294171,True
+A3_UECM,food_2016_2025,2,0.4909,0.4909475410223611,True
+A3_UECM,food_2016_2025,3,<0.001,0.0006328527093243,True
+A3_UECM,food_2016_2025,4,0.3376,0.3376183923434368,True
+A3_UECM,food_2016_2025,5,0.0058,0.0057986707096691,True
+A3_UECM,food_2016_2025,6,yes,yes,True
+A3_UECM,food_2016_2025,7,no,no,True
+A3_UECM,food_2016_2025,8,0.2771,0.2771388062292996,True
+A3_UECM,food_2016_2025,9,0.1559,0.1559385731170721,True
+A3_UECM,food_from_2016,2,0.6929,0.6929050335122962,True
+A3_UECM,food_from_2016,3,<0.001,0.0001230545900601,True
+A3_UECM,food_from_2016,4,0.2316,0.2316217035437106,True
+A3_UECM,food_from_2016,5,0.0067,0.0066594705084984,True
+A3_UECM,food_from_2016,6,yes,yes,True
+A3_UECM,food_from_2016,7,no,no,True
+A3_UECM,food_from_2016,8,0.4424,0.4424014586935725,True
+A3_UECM,food_from_2016,9,0.1343,0.1342820910686595,True
+A3_UECM,food_pre_peg,2,0.1402,0.1402225175754785,True
+A3_UECM,food_pre_peg,3,<0.001,0.0003952542925411,True
+A3_UECM,food_pre_peg,4,0.0563,0.0563176234118599,True
+A3_UECM,food_pre_peg,5,0.0077,0.0076812273767999,True
+A3_UECM,food_pre_peg,6,no,no,True
+A3_UECM,food_pre_peg,7,yes,yes,True
+A3_UECM,food_pre_peg,8,0.0510,0.0510107600460317,True
+A3_UECM,food_pre_peg,9,0.0781,0.0780684752849809,True
+A3_UECM,food_rich_dynamics,2,0.7178,0.7177893242753046,True
+A3_UECM,food_rich_dynamics,3,<0.001,0.000289672464106,True
+A3_UECM,food_rich_dynamics,4,0.4836,0.4835612183352037,True
+A3_UECM,food_rich_dynamics,5,0.0180,0.0180234106678421,True
+A3_UECM,food_rich_dynamics,6,yes,yes,True
+A3_UECM,food_rich_dynamics,7,no,no,True
+A3_UECM,food_rich_dynamics,8,0.3446,0.3446182116797426,True
+A3_UECM,food_rich_dynamics,9,0.1964,0.1964489680473522,True
+A3_UECM,food_hac8,2,0.5008,0.5008246143812622,True
+A3_UECM,food_hac8,3,<0.001,6.436277800970334e-06,True
+A3_UECM,food_hac8,4,0.0130,0.0130313903234509,True
+A3_UECM,food_hac8,5,0.0193,0.0193477792378022,True
+A3_UECM,food_hac8,6,no,no,True
+A3_UECM,food_hac8,7,no,no,True
+A3_UECM,food_hac8,8,0.2056,0.2055958579161662,True
+A3_UECM,food_hac8,9,0.0092,0.0091696130545232,True
+A3_UECM,Count at 5%,2,0 of 23,0 of 23,True
+A3_UECM,Count at 5%,3,21 of 23,21 of 23,True
+A3_UECM,Count at 5%,4,9 of 23,9 of 23,True
+A3_UECM,Count at 5%,5,16 of 23,16 of 23,True
+A3_UECM,Count at 5%,6,9 of 23,9 of 23,True
+A3_UECM,Count at 5%,7,4 of 23,4 of 23,True
+A3_UECM,Count at 5%,8,0 of 23,0 of 23,True
+A3_UECM,Count at 5%,9,11 of 23,11 of 23,True
+A3_SR,food,2,0.6435,0.6434855577532888,True
+A3_SR,food,3,<0.001,6.429699607019486e-07,True
+A3_SR,food,4,0.2605,0.2604764804959754,True
+A3_SR,food,5,0.0686,0.0685740855648446,True
+A3_SR,food,6,no,no,True
+A3_SR,food,7,no,no,True
+A3_SR,food,8,0.3543,0.3542931729955044,True
+A3_SR,food,9,0.0644,0.0643803520284466,True
+A3_SR,nonfood,2,0.0882,0.0881859643736049,True
+A3_SR,nonfood,3,<0.001,3.178570247704694e-13,True
+A3_SR,nonfood,4,<0.001,1.4727453116003226e-05,True
+A3_SR,nonfood,5,0.6245,0.6245233475970468,True
+A3_SR,nonfood,6,yes,yes,True
+A3_SR,nonfood,7,no,no,True
+A3_SR,nonfood,8,0.0307,0.0307442722310694,True
+A3_SR,nonfood,9,0.2055,0.2055066361829597,True
+A3_SR,all,2,0.4402,0.4402191333702928,True
+A3_SR,all,3,0.0019,0.0019153428196869,True
+A3_SR,all,4,0.6117,0.6117071866645288,True
+A3_SR,all,5,0.0436,0.0436116093345784,True
+A3_SR,all,6,no,no,True
+A3_SR,all,7,no,no,True
+A3_SR,all,8,0.4821,0.482116473705243,True
+A3_SR,all,9,0.3705,0.3704896159689409,True
+A3_SR,rel,2,0.3622,0.3621619282043307,True
+A3_SR,rel,3,<0.001,0.0003043540770263,True
+A3_SR,rel,4,0.4318,0.4318151393684815,True
+A3_SR,rel,5,0.3578,0.357827652847467,True
+A3_SR,rel,6,no,no,True
+A3_SR,rel,7,no,no,True
+A3_SR,rel,8,0.3852,0.3852476744952864,True
+A3_SR,rel,9,0.0097,0.0096894816405078,True
+A3_SR,food_symmetric,2,0.3285,0.3285375178075853,True
+A3_SR,food_symmetric,3,<0.001,3.289541522659426e-09,True
+A3_SR,food_symmetric,4,0.0257,0.0256901233078928,True
+A3_SR,food_symmetric,5,0.0840,0.0839665189132285,True
+A3_SR,food_symmetric,6,no,no,True
+A3_SR,food_symmetric,7,no,no,True
+A3_SR,food_symmetric,8,0.2396,0.2395544970888222,True
+A3_SR,food_symmetric,9,0.0173,0.0173300661263865,True
+A3_SR,food_no_events,2,0.5798,0.5798365647272403,True
+A3_SR,food_no_events,3,0.0028,0.002775364998823,True
+A3_SR,food_no_events,4,0.6172,0.6171594627193996,True
+A3_SR,food_no_events,5,0.1443,0.1442508328677752,True
+A3_SR,food_no_events,6,no,no,True
+A3_SR,food_no_events,7,no,no,True
+A3_SR,food_no_events,8,0.2225,0.2225417551852173,True
+A3_SR,food_no_events,9,0.0528,0.0528298518005494,True
+A3_SR,food_sa,2,0.6947,0.6947322061034298,True
+A3_SR,food_sa,3,<0.001,1.3628497052197407e-09,True
+A3_SR,food_sa,4,0.3079,0.3078572858747233,True
+A3_SR,food_sa,5,0.2843,0.2843416530718091,True
+A3_SR,food_sa,6,no,no,True
+A3_SR,food_sa,7,no,no,True
+A3_SR,food_sa,8,0.3610,0.3610222394345131,True
+A3_SR,food_sa,9,0.0207,0.0206777373020458,True
+A3_SR,food_usd_eop,2,0.8540,0.8539741913572964,True
+A3_SR,food_usd_eop,3,0.0796,0.0796155140769519,True
+A3_SR,food_usd_eop,4,0.7617,0.7616711500490563,True
+A3_SR,food_usd_eop,5,0.0914,0.091385090956582,True
+A3_SR,food_usd_eop,6,no,no,True
+A3_SR,food_usd_eop,7,no,no,True
+A3_SR,food_usd_eop,8,0.5543,0.5543012068787545,True
+A3_SR,food_usd_eop,9,0.0967,0.0966510104132193,True
+A3_SR,food_thr_0.2pct,2,0.6481,0.6480769541378923,True
+A3_SR,food_thr_0.2pct,3,<0.001,6.269783228582095e-07,True
+A3_SR,food_thr_0.2pct,4,0.2703,0.2703414990709293,True
+A3_SR,food_thr_0.2pct,5,0.0729,0.072928850110242,True
+A3_SR,food_thr_0.2pct,6,no,no,True
+A3_SR,food_thr_0.2pct,7,no,no,True
+A3_SR,food_thr_0.2pct,8,0.3461,0.3460807676987952,True
+A3_SR,food_thr_0.2pct,9,0.0627,0.0627294087395932,True
+A3_SR,food_fao_cereals,2,0.4630,0.4630469631218361,True
+A3_SR,food_fao_cereals,3,<0.001,1.6240618765138185e-06,True
+A3_SR,food_fao_cereals,4,0.1515,0.151471010726115,True
+A3_SR,food_fao_cereals,5,0.0563,0.0563272148737695,True
+A3_SR,food_fao_cereals,6,no,no,True
+A3_SR,food_fao_cereals,7,no,no,True
+A3_SR,food_fao_cereals,8,0.1840,0.1840045771229234,True
+A3_SR,food_fao_cereals,9,0.3025,0.3024801604361954,True
+A3_SR,food_remit_inflow,2,0.6412,0.6411886205432433,True
+A3_SR,food_remit_inflow,3,<0.001,3.107746452083137e-06,True
+A3_SR,food_remit_inflow,4,0.3984,0.3983862793621635,True
+A3_SR,food_remit_inflow,5,0.0366,0.0366358696460126,True
+A3_SR,food_remit_inflow,6,no,no,True
+A3_SR,food_remit_inflow,7,no,no,True
+A3_SR,food_remit_inflow,8,0.3464,0.3463820637997853,True
+A3_SR,food_remit_inflow,9,0.0779,0.0779273224305587,True
+A3_SR,food_remit_russia,2,0.6582,0.6582317392218067,True
+A3_SR,food_remit_russia,3,<0.001,2.299646288664928e-06,True
+A3_SR,food_remit_russia,4,0.3415,0.3415027237415405,True
+A3_SR,food_remit_russia,5,0.0406,0.040613420374778,True
+A3_SR,food_remit_russia,6,no,no,True
+A3_SR,food_remit_russia,7,no,no,True
+A3_SR,food_remit_russia,8,0.3647,0.3646946813667939,True
+A3_SR,food_remit_russia,9,0.0773,0.0773017759387036,True
+A3_SR,food_no_rub,2,0.7362,0.7361888245246903,True
+A3_SR,food_no_rub,3,<0.001,1.9903628487810337e-07,True
+A3_SR,food_no_rub,4,0.0953,0.0953445263015985,True
+A3_SR,food_no_rub,5,0.0584,0.0583550418571954,True
+A3_SR,food_no_rub,6,no,no,True
+A3_SR,food_no_rub,7,no,no,True
+A3_SR,food_no_rub,8,0.3774,0.3774108196626309,True
+A3_SR,food_no_rub,9,0.0588,0.058838696381264,True
+A3_SR,food_brent_mprate,2,0.8232,0.8232453725975302,True
+A3_SR,food_brent_mprate,3,<0.001,2.714907577689659e-05,True
+A3_SR,food_brent_mprate,4,0.7124,0.7123539548051162,True
+A3_SR,food_brent_mprate,5,0.0925,0.0924804531988637,True
+A3_SR,food_brent_mprate,6,no,no,True
+A3_SR,food_brent_mprate,7,no,no,True
+A3_SR,food_brent_mprate,8,0.5406,0.5406440871360305,True
+A3_SR,food_brent_mprate,9,0.1051,0.1051386979361249,True
+A3_SR,food_kzt,2,0.1799,0.1798962459421568,True
+A3_SR,food_kzt,3,<0.001,5.18151202358579e-07,True
+A3_SR,food_kzt,4,0.0034,0.0034391667988904,True
+A3_SR,food_kzt,5,0.0190,0.0189539522532348,True
+A3_SR,food_kzt,6,no,no,True
+A3_SR,food_kzt,7,no,no,True
+A3_SR,food_kzt,8,0.0694,0.0694425208805324,True
+A3_SR,food_kzt,9,0.1786,0.1785578890018751,True
+A3_SR,food_pre_war,2,0.7933,0.7932938956934799,True
+A3_SR,food_pre_war,3,0.0082,0.0081635204994591,True
+A3_SR,food_pre_war,4,0.8549,0.854850463437572,True
+A3_SR,food_pre_war,5,0.0012,0.0012305137012282,True
+A3_SR,food_pre_war,6,no,no,True
+A3_SR,food_pre_war,7,no,no,True
+A3_SR,food_pre_war,8,0.6828,0.6827665655048318,True
+A3_SR,food_pre_war,9,0.1762,0.176177705436775,True
+A3_SR,food_war_mar_only,2,0.6667,0.6667497577358614,True
+A3_SR,food_war_mar_only,3,<0.001,2.594426528348011e-06,True
+A3_SR,food_war_mar_only,4,0.4548,0.4548171962361242,True
+A3_SR,food_war_mar_only,5,0.1712,0.1711877031427873,True
+A3_SR,food_war_mar_only,6,no,no,True
+A3_SR,food_war_mar_only,7,no,no,True
+A3_SR,food_war_mar_only,8,0.3557,0.3556798044819421,True
+A3_SR,food_war_mar_only,9,0.1024,0.1023864110105328,True
+A3_SR,food_war_months,2,0.3913,0.391299852408622,True
+A3_SR,food_war_months,3,<0.001,0.0001113427622207,True
+A3_SR,food_war_months,4,0.0749,0.0748729968769083,True
+A3_SR,food_war_months,5,0.1044,0.1043677606514962,True
+A3_SR,food_war_months,6,no,no,True
+A3_SR,food_war_months,7,no,no,True
+A3_SR,food_war_months,8,0.1301,0.1300643069637502,True
+A3_SR,food_war_months,9,0.0347,0.0346672389864839,True
+A3_SR,food_2016_2025,2,0.4178,0.4177634724193961,True
+A3_SR,food_2016_2025,3,<0.001,0.0004883333087185,True
+A3_SR,food_2016_2025,4,0.0459,0.0459066707922239,True
+A3_SR,food_2016_2025,5,0.0020,0.0019670077354485,True
+A3_SR,food_2016_2025,6,no,no,True
+A3_SR,food_2016_2025,7,yes,yes,True
+A3_SR,food_2016_2025,8,0.1205,0.1205107872945519,True
+A3_SR,food_2016_2025,9,0.2055,0.2055237649645851,True
+A3_SR,food_from_2016,2,0.2153,0.2153485341058588,True
+A3_SR,food_from_2016,3,<0.001,4.848428570136539e-05,True
+A3_SR,food_from_2016,4,0.0920,0.0920105373811965,True
+A3_SR,food_from_2016,5,0.0037,0.0037247057412697,True
+A3_SR,food_from_2016,6,no,no,True
+A3_SR,food_from_2016,7,no,no,True
+A3_SR,food_from_2016,8,0.0815,0.0815144319338338,True
+A3_SR,food_from_2016,9,0.2784,0.2784236038359102,True
+A3_SR,food_pre_peg,2,0.7786,0.7786066950406267,True
+A3_SR,food_pre_peg,3,<0.001,4.293103709044279e-06,True
+A3_SR,food_pre_peg,4,0.2535,0.2534971545261895,True
+A3_SR,food_pre_peg,5,0.0224,0.0223978292963446,True
+A3_SR,food_pre_peg,6,no,no,True
+A3_SR,food_pre_peg,7,no,no,True
+A3_SR,food_pre_peg,8,0.4788,0.4787506556671365,True
+A3_SR,food_pre_peg,9,0.1109,0.1108776480729719,True
+A3_SR,food_rich_dynamics,2,0.7017,0.7016947113939165,True
+A3_SR,food_rich_dynamics,3,<0.001,6.778317036297887e-06,True
+A3_SR,food_rich_dynamics,4,0.3706,0.3706006901288439,True
+A3_SR,food_rich_dynamics,5,0.0328,0.0327979399785676,True
+A3_SR,food_rich_dynamics,6,no,no,True
+A3_SR,food_rich_dynamics,7,no,no,True
+A3_SR,food_rich_dynamics,8,0.2969,0.2969353987074882,True
+A3_SR,food_rich_dynamics,9,0.0516,0.0515813276577976,True
+A3_SR,food_hac8,2,0.6435,0.6434855577532888,True
+A3_SR,food_hac8,3,<0.001,6.429699607019486e-07,True
+A3_SR,food_hac8,4,0.2605,0.2604764804959754,True
+A3_SR,food_hac8,5,0.0686,0.0685740855648446,True
+A3_SR,food_hac8,6,no,no,True
+A3_SR,food_hac8,7,no,no,True
+A3_SR,food_hac8,8,0.3543,0.3542931729955044,True
+A3_SR,food_hac8,9,0.0644,0.0643803520284466,True
+A3_SR,Count at 5%,2,0 of 23,0 of 23,True
+A3_SR,Count at 5%,3,22 of 23,22 of 23,True
+A3_SR,Count at 5%,4,4 of 23,4 of 23,True
+A3_SR,Count at 5%,5,9 of 23,9 of 23,True
+A3_SR,Count at 5%,6,1 of 23,1 of 23,True
+A3_SR,Count at 5%,7,1 of 23,1 of 23,True
+A3_SR,Count at 5%,8,1 of 23,1 of 23,True
+A3_SR,Count at 5%,9,4 of 23,4 of 23,True
+A5.2,food,2,1.616,1.6155050255004608,True
+A5.2,food,3,4.345,4.345147712303829,True
+A5.2,food,4,0.6725,0.6725,True
+A5.2,food,5,-2.914,-2.91368072100582,True
+A5.2,food,6,-4.077,-4.077355035996174,True
+A5.2,food,7,0.2837,0.2837,True
+A5.2,food,8,1.894,1.8938438868598475,True
+A5.2,food,9,4.554,4.554178653109037,True
+A5.2,food,10,0.5594,0.5594,True
+A5.2,nonfood,2,5.832,5.831670146279908,True
+A5.2,nonfood,3,2.681,2.6813864825110665,True
+A5.2,nonfood,4,0.0001,0.0001,True
+A5.2,nonfood,5,-0.024,-0.0243507849674631,True
+A5.2,nonfood,6,-2.768,-2.7678639852720583,True
+A5.2,nonfood,7,0.8355,0.8355,True
+A5.2,nonfood,8,6.983,6.982757999627879,True
+A5.2,nonfood,9,2.893,2.892975355244851,True
+A5.2,nonfood,10,0.0001,0.0001,True
+A5.2,all,2,3.489,3.4890634158065343,True
+A5.2,all,3,3.303,3.302660932314317,True
+A5.2,all,4,0.0380,0.038,True
+A5.2,all,5,-0.525,-0.5247121215119133,True
+A5.2,all,6,-3.226,-3.226151280642884,True
+A5.2,all,7,0.8766,0.8766,True
+A5.2,all,8,3.922,3.922059808077357,True
+A5.2,all,9,3.629,3.628771076494667,True
+A5.2,all,10,0.0326,0.0326,True
+A5.2,rel,2,1.529,1.5285268999353443,True
+A5.2,rel,3,4.411,4.411191435719951,True
+A5.2,rel,4,0.7651,0.7651,True
+A5.2,rel,5,-2.897,-2.8972031295473677,True
+A5.2,rel,6,-4.286,-4.286036059971144,True
+A5.2,rel,7,0.3823,0.3823,True
+A5.2,rel,8,1.655,1.654977415471056,True
+A5.2,rel,9,4.535,4.53493782104708,True
+A5.2,rel,10,0.6148,0.6148,True
+A5.2,food_pre_war,2,5.551,5.550537271608396,True
+A5.2,food_pre_war,3,5.000,4.999940797351298,True
+A5.2,food_pre_war,4,0.0312,0.0312,True
+A5.2,food_pre_war,5,-5.660,-5.659774831495425,True
+A5.2,food_pre_war,6,-4.198,-4.197953253203096,True
+A5.2,food_pre_war,7,0.0039,0.0039,True
+A5.2,food_pre_war,8,5.763,5.762658348930816,True
+A5.2,food_pre_war,9,3.888,3.8881804278244103,True
+A5.2,food_pre_war,10,0.0071,0.0071,True
+A5.1,Mean +,2.1,-0.91,-0.91036028236377,True
+A5.1,Mean +,2.2,-0.91,-0.91036028236377,True
+A5.1,Mean +,3.1,-10.51,-10.510150355031634,True
+A5.1,Mean +,3.2,-10.51,-10.510150355031634,True
+A5.1,Mean +,4,0.15,0.149444229610973,True
+A5.1,Mean +,5,-2.70,-2.698206727923572,True
+A5.1,Mean +,6,I(1),I(1),True
+A5.1,Mean -,2.1,-0.25,-0.2488120886469866,True
+A5.1,Mean -,2.2,-0.14,-0.1397537261387167,True
+A5.1,Mean -,3.1,-11.52,-11.524781187394934,True
+A5.1,Mean -,3.2,-11.52,-11.524781187394934,True
+A5.1,Mean -,4,0.07,0.0708603637772626,True
+A5.1,Mean -,5,-6.21,-6.208407873827965,True
+A5.1,Mean -,6,I(1),I(1),True
+A5.1,Month-end +,2.1,-0.95,-0.9504081591920974,True
+A5.1,Month-end +,2.2,-1.01,-1.008407353574999,True
+A5.1,Month-end +,3.1,-4.21,-4.211027815852742,True
+A5.1,Month-end +,3.2,-5.07,-5.0656884686685615,True
+A5.1,Month-end +,4,0.18,0.1804737096691123,True
+A5.1,Month-end +,5,-3.34,-3.3411000458795224,True
+A5.1,Month-end +,6,I(1),I(1),True
+A5.1,Month-end -,2.1,-0.41,-0.4104554005167511,True
+A5.1,Month-end -,2.2,-0.35,-0.353864508163173,True
+A5.1,Month-end -,3.1,-11.46,-11.45825141129547,True
+A5.1,Month-end -,3.2,-11.46,-11.45825141129547,True
+A5.1,Month-end -,4,0.09,0.091057669717878,True
+A5.1,Month-end -,5,-3.53,-3.5319709813835085,True
+A5.1,Month-end -,6,I(1),I(1),True
+A5.1,Threshold +,2.1,-0.93,-0.9271568129486424,True
+A5.1,Threshold +,2.2,-0.93,-0.9271568129486424,True
+A5.1,Threshold +,3.1,-10.48,-10.477229729094072,True
+A5.1,Threshold +,3.2,-10.48,-10.477229729094072,True
+A5.1,Threshold +,4,0.15,0.1503548374723438,True
+A5.1,Threshold +,5,-2.88,-2.878086502941398,True
+A5.1,Threshold +,6,I(1),I(1),True
+A5.1,Threshold -,2.1,-0.26,-0.26288513321202,True
+A5.1,Threshold -,2.2,-0.15,-0.1535638350515674,True
+A5.1,Threshold -,3.1,-11.50,-11.503473913721544,True
+A5.1,Threshold -,3.2,-11.50,-11.503473913721544,True
+A5.1,Threshold -,4,0.07,0.0682474989981205,True
+A5.1,Threshold -,5,-6.10,-6.103285137199328,True
+A5.1,Threshold -,6,I(1),I(1),True
+Abstract,claims,impact+,0.18,0.1804706483038475,True
+Abstract,claims,impact-,0.21,0.2076492244793482,True
+Abstract,claims,month12+,0.37,0.3681768816465391,True
+Abstract,claims,month12-,0.42,0.4236237009378477,True
+Abstract,claims,Wald,0.830,0.8297084356780716,True
+Abstract,claims,F,1.62,1.6155050255004535,True
+Abstract,claims,min p,0.136,0.135569479471035,True
+Abstract,claims,negative,15,15,True
+Abstract,claims,positive,7,7,True
+Conclusions,claims,min,-0.400,-0.4000094304820966,True
+Conclusions,claims,max,0.156,0.1564911782386853,True
+Conclusions,claims,rho,-0.0307,-0.0307291841945824,True
+Conclusions,claims,cover zero,22,22,True
+Diagnostics,UECM,BG12_p,0.501,0.5008246143812622,True
+Diagnostics,UECM,ARCH6_p,0.009,0.0091696130545232,True
+Diagnostics,UECM,BP_p,<0.001,6.436277800970334e-06,True
+Diagnostics,UECM,JB_p,0.013,0.0130313903234509,True
+Diagnostics,UECM,RESET_p,0.019,0.0193477792378022,True
+Diagnostics,UECM,Pearson_K,3.99,3.987995933493356,True
+Diagnostics,UECM,excess,0.99,0.987995933493356,True
+Diagnostics,SR,BG12_p,0.643,0.6434855577532888,True
+Diagnostics,SR,ARCH6_p,0.064,0.0643803520284466,True
+Diagnostics,SR,BP_p,<0.001,6.429699607019486e-07,True
+Diagnostics,SR,JB_p,0.260,0.2604764804959754,True
+Diagnostics,SR,RESET_p,0.069,0.0685740855648446,True
+Diagnostics,SR,Pearson_K,3.56,3.563230441796004,True
+Diagnostics,SR,excess,0.56,0.5632304417960041,True
+Outliers,food UECM,2010-08-01,3.383,3.382739546535441,True
+Outliers,food UECM,2020-05-01,-4.647,-4.647113748092201,True
+Outliers,food SR,2020-05-01,-5.020,-5.020166291780566,True
+Outliers,food_symmetric SR,2020-05-01,-5.248,-5.2482377337385575,True
+Figures,1,SHA256,f1e331aba62dd958a454fc34842665798efdc58d2f49ca94f4484aed64716e25,f1e331aba62dd958a454fc34842665798efdc58d2f49ca94f4484aed64716e25,True
+Figures,2,SHA256,b071c90b02cf547aa00f20190b7062b16df17d25a49575cff1fdc5e027c67a07,b071c90b02cf547aa00f20190b7062b16df17d25a49575cff1fdc5e027c67a07,True
+Figures,3,SHA256,55ea41cd24c5db5f8426d4bfb6fb9f0fa517734e4c6870a4a65509960d37e23a,55ea41cd24c5db5f8426d4bfb6fb9f0fa517734e4c6870a4a65509960d37e23a,True
+Figures,4,SHA256,246f05b459071e3ca97fab46976c344cbe043f77c6c365dd4fdfc2648a2c882d,246f05b459071e3ca97fab46976c344cbe043f77c6c365dd4fdfc2648a2c882d,True
